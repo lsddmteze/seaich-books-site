@@ -8,7 +8,7 @@
 window.SITE_CONFIG = {
   amazonPaperback: "",
   amazonKindle: "",
-  newsletterEndpoint: "",
+  newsletterEndpoint: "/api/subscribe",
   contactEndpoint: "",
   ga4: ""
 };

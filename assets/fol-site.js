@@ -166,7 +166,7 @@
       var data = {}; new FormData(f).forEach(function (v, k) { data[k] = v; });
       if (data.website) return; /* honeypot */
       data.source = location.pathname; data.form = kind;
-      var endpoint = kind === "contact" ? (CFG.contactEndpoint || CFG.newsletterEndpoint) : CFG.newsletterEndpoint;
+      var endpoint = (kind === "contact" || kind === "course") ? CFG.contactEndpoint : CFG.newsletterEndpoint;
       var sample = f.getAttribute("data-sample");
       function revealSample(prefix) {
         if (!msg) return;

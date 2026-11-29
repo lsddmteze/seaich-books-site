@@ -233,7 +233,7 @@
       if (data.website) return; /* honeypot */
       data.source = location.pathname; data.form = kind;
       for (var ak in ATTR) if (ATTR.hasOwnProperty(ak)) data[ak] = ATTR[ak];
-      var endpoint = (kind === "contact" || kind === "course") ? (CFG.contactEndpoint || CFG.newsletterEndpoint) : CFG.newsletterEndpoint;
+      var endpoint = (kind === "contact" || kind === "course") ? CFG.contactEndpoint : CFG.newsletterEndpoint;
       var isMsg = kind === "contact" || kind === "course";
       var sample = f.getAttribute("data-sample");
       function revealSample(prefix) {

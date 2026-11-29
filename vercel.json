@@ -53,6 +53,42 @@
      "value": "SAMEORIGIN"
     }
    ]
+  },
+  {
+   "source": "/llms.txt",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  },
+  {
+   "source": "/llms-full.txt",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  },
+  {
+   "source": "/far-off-land/llms.txt",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  },
+  {
+   "source": "/far-off-land/llms-full.txt",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
   }
  ],
  "redirects": [
@@ -219,6 +255,17 @@
     }
    ],
    "destination": "https://eugeneseaich.com/:path",
+   "permanent": true
+  },
+  {
+   "source": "/The-Far-Off-Land_Free-Sample.pdf",
+   "has": [
+    {
+     "type": "host",
+     "value": "(eugeneseaich\\.com|seaich-books\\.vercel\\.app)"
+    }
+   ],
+   "destination": "https://thefaroffland.com/The-Far-Off-Land_Free-Sample.pdf",
    "permanent": true
   },
   {
