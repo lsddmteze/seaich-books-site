@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://eugeneseaich.com/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority><image:image><image:loc>https://eugeneseaich.com/img/og-um.jpg</image:loc></image:image></url>
-<url><loc>https://eugeneseaich.com/about</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+<url><loc>https://eugeneseaich.com/about</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://eugeneseaich.com/accessibility</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
 <url><loc>https://eugeneseaich.com/ancient-texts</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
 <url><loc>https://eugeneseaich.com/ancient-texts/complete-edition</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
@@ -13,9 +13,9 @@
 <url><loc>https://eugeneseaich.com/ancient-texts/volume-5</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://eugeneseaich.com/ancient-texts/volume-6</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://eugeneseaich.com/buy</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-<url><loc>https://eugeneseaich.com/contact</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
+<url><loc>https://eugeneseaich.com/contact</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
 <url><loc>https://eugeneseaich.com/editorial-standards</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-<url><loc>https://eugeneseaich.com/eric-hendrickson</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+<url><loc>https://eugeneseaich.com/eric-hendrickson</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://eugeneseaich.com/eugene-seaich</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
 <url><loc>https://eugeneseaich.com/privacy</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
 <url><loc>https://eugeneseaich.com/site-map</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
