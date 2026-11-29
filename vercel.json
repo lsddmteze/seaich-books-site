@@ -431,11 +431,6 @@
    "permanent": true
   },
   {
-   "source": "/ancient-texts/questions",
-   "destination": "/ancient-texts",
-   "permanent": true
-  },
-  {
    "source": "/site-index",
    "destination": "/site-map",
    "permanent": true

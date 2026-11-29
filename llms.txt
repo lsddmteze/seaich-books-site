@@ -18,6 +18,7 @@
 - [All 25 chapters, each with an “In brief” summary](https://eugeneseaich.com/understanding-mormonism/chapters)
 - [Study resources](https://eugeneseaich.com/understanding-mormonism/study-resources)
 - [Editorial method](https://eugeneseaich.com/understanding-mormonism/editorial-method)
+- [Press and libraries](https://eugeneseaich.com/understanding-mormonism/press) — review copies, interviews, library ordering details
 
 ## Mormonism, the Dead Sea Scrolls, and the Nag Hammadi Texts
 - Mormonism, the Dead Sea Scrolls, and the Nag Hammadi Texts: Early Christianity, Gnosticism, LDS Temple Traditions, and Ancient Religious Parallels — 2026 Annotated Edition; 168 pages; 13 chapters
@@ -41,7 +42,8 @@
 - [The Complete Six-Volume Edition (Kindle)](https://eugeneseaich.com/ancient-texts/complete-edition)
 - [Series FAQ: Is Mormonism Christian? (29 answers with scripture citations)](https://eugeneseaich.com/ancient-texts/faq)
 
-## Research questions and reference (ported from the previous site, 2026-11-03)
+## Research questions and reference
+- [All research questions (hub)](https://eugeneseaich.com/ancient-texts/questions) — every long-form question essay, grouped by volume, with links to the FAQs.
 - [Deuteronomy 32:8 and the sons of God](https://eugeneseaich.com/ancient-texts/questions/deuteronomy-32-8) — the Dead Sea Scrolls reading "sons of God" and why the textual difference matters.
 - [Psalm 82: "Ye Are Gods" and the divine council](https://eugeneseaich.com/ancient-texts/questions/divine-council-psalm-82) — "Ye are gods," the divine council, and the interpretations behind the text.
 - [Theosis: Did Early Christians Believe Humans Could Become Gods?](https://eugeneseaich.com/ancient-texts/questions/theosis-early-christianity) — early Christian deification and its comparison with Latter-day Saint exaltation.
@@ -58,6 +60,6 @@
 - [Site map (every page)](https://eugeneseaich.com/site-map)
 - Full text for AI systems: [llms-full.txt](https://eugeneseaich.com/llms-full.txt)
 
-## 2026-11-03 update — Claim Levels and four research-question articles ported from the previous site (seaich-books.vercel.app, October 2026 version). The ebooks and series pages were not carried over; their old addresses redirect to the Ancient Texts hub. Page counts quoted on the kit page match the six volume pages.
+## 2026-11-29 update — Research-questions hub added at https://eugeneseaich.com/ancient-texts/questions. All addresses are extensionless (for example /understanding-mormonism/faq); .html addresses redirect permanently to them.
 
 ## 2026-11-27 update — The Far-Off Land moved to its own site, thefaroffland.com; its old eugeneseaich.com/far-off-land addresses redirect there permanently.

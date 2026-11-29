@@ -292,7 +292,7 @@ dialog.lb::backdrop{background:rgba(5,13,36,.88)}
 .site-foot a{color:var(--on-night)}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
 @media (max-width:800px){.foot-grid{grid-template-columns:1fr}}
-.site-foot h2{font-size:1.4rem;color:var(--cream)}
+.site-foot h2,.site-foot .foot-h{font-family:var(--display);font-size:1.4rem;font-weight:700;line-height:1.08;color:var(--cream);margin:0 0 .5em}
 .site-foot ul{list-style:none;padding:0;margin:0}
 .site-foot li{margin-bottom:.35rem}
 .legal{border-top:1px solid #1d2c55;margin-top:2.2rem;padding-top:1.4rem;font-size:.92rem}

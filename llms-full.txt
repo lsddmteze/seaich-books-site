@@ -473,7 +473,8 @@ A: Seaich argues the reverse: that Freemasonry preserved fragments of ancient te
 Q: Did early Christians believe in a premortal life?
 A: Seaich argues they did. He finds the doctrine in the Wisdom of Solomon, Paul, John and 1 Enoch, and notes that it remained part of Christian thought until it was condemned in A.D. 553. (Chapter 23)
 
-## Research questions (ported from the previous site, 2026-11-03)
+## Research questions
+- [All research questions (hub)](https://eugeneseaich.com/ancient-texts/questions) — every long-form question essay, grouped by volume, with links to the FAQs.
 
 Q: What does Deuteronomy 32:8 originally say?
 A: The Masoretic Text reads "sons of Israel," but the Dead Sea Scroll 4QDeut-j reads "sons of God," and most Septuagint manuscripts read "angels of God." Many textual scholars consider "sons of God" the older reading, pointing to a divine council in early Israelite belief. (Claim Level 3)
@@ -489,6 +490,6 @@ A: Seaich argues the New Testament foretold a falling away, and that as the orig
 
 Claim Levels: every disputed theory is labeled Claim Level 1 (Latter-day Saint scripture and doctrine), 2 (the author's interpretation), 3 (historical reconstruction), or 4 (analogy and speculation). The governing rule is: resemblance does not equal transmission.
 
-## 2026-11-03 update — Claim Levels and four research-question articles ported from the previous site (seaich-books.vercel.app, October 2026 version). The ebooks and series pages were not carried over; their old addresses redirect to the Ancient Texts hub.
+## 2026-11-29 update — Research-questions hub added at https://eugeneseaich.com/ancient-texts/questions. All addresses are extensionless (for example /understanding-mormonism/faq); .html addresses redirect permanently to them.
 
 ## 2026-11-27 update — The Far-Off Land moved to its own site, thefaroffland.com; its old eugeneseaich.com/far-off-land addresses redirect there permanently.
