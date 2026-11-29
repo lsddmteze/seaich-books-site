@@ -266,6 +266,17 @@
    "permanent": true
   },
   {
+   "source": "/:path*",
+   "has": [
+    {
+     "type": "host",
+     "value": "seaich-books.vercel.app"
+    }
+   ],
+   "destination": "https://eugeneseaich.com/:path*",
+   "permanent": true
+  },
+  {
    "source": "/metadata-seo-kit",
    "destination": "/",
    "permanent": true
