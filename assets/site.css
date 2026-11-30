@@ -441,6 +441,8 @@ dialog.search::backdrop{background:rgba(5,13,36,.7)}
 .sitemap-group ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.3rem 1.6rem}
 .sitemap-group li{padding:.35rem 0}
 .sitemap-group li span{display:block;color:var(--muted);font-size:.95rem}
+.sitemap-group li ul{display:block;margin:.35rem 0 0 .9rem;font-size:.95rem}
+.sitemap-group li ul li{padding:.1rem 0}
 .formats{width:100%;border-collapse:collapse;margin:1rem 0 1.4rem;font-size:1.05rem}
 .formats th,.formats td{border-bottom:1px solid var(--rule);padding:.6rem .5rem;text-align:left;vertical-align:top}
 .formats th{font-family:var(--label);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
