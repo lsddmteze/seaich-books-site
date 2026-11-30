@@ -497,3 +497,7 @@ Claim Levels: every disputed theory is labeled Claim Level 1 (Latter-day Saint s
 
 ## 2026-11-29 update — Research-questions hub added at https://eugeneseaich.com/ancient-texts/questions. All addresses are extensionless (for example /understanding-mormonism/faq); .html addresses redirect permanently to them.
 
+
+
+# The Great Mystery — Eugene Seaich (complete text available)
+The complete text of The Great Mystery (Introduction, 8 chapters, all notes, bibliography) is at https://eugeneseaich.com/the-great-mystery/llms-full.txt. Reading edition: https://eugeneseaich.com/the-great-mystery

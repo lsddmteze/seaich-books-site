@@ -89,6 +89,24 @@
      "value": "noindex"
     }
    ]
+  },
+  {
+   "source": "/the-great-mystery/llms-full.txt",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  },
+  {
+   "source": "/the-great-mystery/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+    }
+   ]
   }
  ],
  "redirects": [
@@ -496,6 +514,46 @@
   {
    "source": "/faq",
    "destination": "/ancient-texts/faq",
+   "permanent": true
+  },
+  {
+   "source": "/great-mystery",
+   "destination": "/the-great-mystery",
+   "permanent": true
+  },
+  {
+   "source": "/a-great-mystery",
+   "destination": "/the-great-mystery",
+   "permanent": true
+  },
+  {
+   "source": "/sacred-embrace",
+   "destination": "/the-great-mystery",
+   "permanent": true
+  },
+  {
+   "source": "/the-sacred-embrace",
+   "destination": "/the-great-mystery",
+   "permanent": true
+  },
+  {
+   "source": "/embracing-cherubim",
+   "destination": "/the-great-mystery/chapter-1",
+   "permanent": true
+  },
+  {
+   "source": "/the-great-mystery/contents",
+   "destination": "/the-great-mystery#contents",
+   "permanent": true
+  },
+  {
+   "source": "/the-great-mystery/faq",
+   "destination": "/the-great-mystery#faq",
+   "permanent": true
+  },
+  {
+   "source": "/the-great-mystery/chapter-0",
+   "destination": "/the-great-mystery/introduction",
    "permanent": true
   }
  ]

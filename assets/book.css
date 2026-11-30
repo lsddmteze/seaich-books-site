@@ -1,0 +1,47 @@
+/* The Great Mystery — web edition reading styles (extends site.css) */
+.book-text p{margin:0 0 1.05em}
+.book-text blockquote{margin:1.3em 0 1.3em .4em;padding:.1em 0 .1em 1.1em;border-left:3px solid var(--rule);font-size:.93em;line-height:1.55;color:var(--ink)}
+.book-text blockquote p{margin:0}
+sup.fn{line-height:0;font-size:.68em;vertical-align:super;margin-left:.05em}
+sup.fn a{font-family:var(--label);font-weight:600;text-decoration:none;color:var(--gold-ink);padding:0 .12em;border-radius:2px}
+sup.fn a:hover,sup.fn a:focus{background:var(--paper);text-decoration:underline}
+.lost{color:var(--muted);cursor:help;white-space:nowrap}
+.brief{background:var(--paper);border-left:4px solid var(--gold);padding:1rem 1.2rem;margin:0 0 2rem;font-size:1.08rem;line-height:1.55}
+.brief .eyebrow{margin:0 0 .35rem}
+.brief p{margin:.3rem 0}
+.h-small{font-size:1.35rem;margin:2rem 0 .8rem}
+.notes{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1.2rem;font-size:1rem;line-height:1.5}
+.notes h2{font-size:1.35rem;margin:0 0 .4rem}
+.notes .notes-k{font-size:.92rem;margin:0 0 1rem}
+.notes ol{padding-left:2.6rem;margin:0}
+.notes li{margin:0 0 .65rem;padding:.15rem .3rem;overflow-wrap:anywhere}
+.notes li::marker{font-family:var(--label);font-size:.8em;color:var(--gold-ink)}
+.notes li:target,.book-text sup:target{background:#fbf3dc;outline:2px solid var(--gold);outline-offset:2px}
+.fn-back{text-decoration:none;color:var(--gold-ink);margin-left:.2rem}
+.cite{margin-top:2rem;font-size:.98rem}
+.cite summary{cursor:pointer;font-family:var(--label);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+.cite p{background:var(--paper);padding:.8rem 1rem;margin:.6rem 0 0}
+.book-toc{list-style:none;padding:0;margin:0 0 1.6rem}
+.book-toc>li{border-bottom:1px solid var(--rule);padding:.7rem 0}
+.book-toc .ch-link{display:block;text-decoration:none;color:var(--ink)}
+.book-toc .ch-link b{display:block;font-family:var(--display);color:var(--navy);font-size:1.12rem}
+.book-toc .ch-link small{display:block;font-family:var(--label);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+.book-toc .ch-link span{display:block;color:var(--muted);font-size:1rem;margin-top:.15rem}
+.book-toc .ch-link:hover b,.book-toc .ch-link[aria-current] b{color:var(--gold-ink)}
+.book-toc details{margin-top:.4rem}
+.book-toc summary{cursor:pointer;font-size:.95rem;color:var(--muted)}
+.sec-list{margin:.4rem 0 .2rem;padding-left:1.4rem}
+.sec-list li{margin:.25rem 0}
+.sec-list a{color:var(--ink)}
+.sec-list a[aria-current]{font-weight:600;color:var(--gold-ink)}
+.toc-drawer{margin-top:1.5rem;border:1px solid var(--rule);padding:.8rem 1rem;background:var(--paper)}
+.toc-drawer>summary{cursor:pointer;font-family:var(--label);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+.toc-drawer .book-toc{margin:.8rem 0 0}
+.bib{list-style:none;padding:0;margin:0 0 1rem;font-size:1.02rem;line-height:1.5}
+.bib li{padding-left:1.6rem;text-indent:-1.6rem;margin:0 0 .5rem}
+.bib-jump{position:sticky;top:0;background:var(--bg,#fff);padding:.5rem 0;z-index:5}
+.bib-jump a{font-family:var(--label);font-weight:600;text-decoration:none;padding:.1rem .35rem}
+.epigraph{margin:2rem 0;padding-left:1.2rem;border-left:3px solid var(--gold);font-style:italic}
+.epigraph p:last-child{font-style:normal;font-size:.95rem;color:var(--muted)}
+@media (max-width:600px){.notes ol{padding-left:2.1rem}}
+@media print{.site-head,.subnav,.share,.pager,.toc-drawer,.buybar,.site-foot,.progress,.to-top{display:none!important}.reader{max-width:none;font-size:11.5pt}}
