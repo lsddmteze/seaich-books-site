@@ -12,6 +12,7 @@ const BOOKS = {
   "understanding-mormonism": "Book: Understanding Mormonism",
   "ancient-texts": "Book: Ancient Texts and Mormonism",
   "dead-sea-scrolls": "Book: Dead Sea Scrolls and Nag Hammadi",
+  "the-great-mystery": "Book: The Great Mystery",
   "far-off-land": "Book: The Far-Off Land"
 };
 const ROLES = ["Reader", "Researcher or student", "Clinician or therapist", "Teacher or librarian", "Educator or librarian", "Book club or study group", "Journalist or podcaster"];
