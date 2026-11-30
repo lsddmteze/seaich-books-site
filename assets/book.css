@@ -45,3 +45,14 @@ sup.fn a:hover,sup.fn a:focus{background:var(--paper);text-decoration:underline}
 .epigraph p:last-child{font-style:normal;font-size:.95rem;color:var(--muted)}
 @media (max-width:600px){.notes ol{padding-left:2.1rem}}
 @media print{.site-head,.subnav,.share,.pager,.toc-drawer,.buybar,.site-foot,.progress,.to-top{display:none!important}.reader{max-width:none;font-size:11.5pt}}
+.more-books{margin:2.4rem 0 1rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.more-books .mb-lead{font-size:1.02rem;color:var(--muted);margin:0 0 1rem}
+.mb-card{display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start;background:var(--paper);border:1px solid var(--rule);padding:1rem;margin:0 0 .9rem}
+.mb-card img{display:block;width:96px;height:auto;box-shadow:0 4px 14px rgba(11,31,74,.25)}
+.mb-cover{display:flex;align-items:center;justify-content:center;width:96px;height:154px;background:var(--navy);color:#f4ecda;font-family:var(--display);font-size:.74rem;line-height:1.2;text-align:center;padding:.4rem;overflow-wrap:anywhere;box-shadow:0 4px 14px rgba(11,31,74,.25);border:1px solid #a07a18}
+.mb-t{display:block;font-family:var(--display);font-weight:700;color:var(--navy);font-size:1.12rem;line-height:1.25;text-decoration:none}
+.mb-t:hover{color:var(--gold-ink)}
+.mb-card p{margin:.35rem 0 .7rem;font-size:1rem;line-height:1.45}
+.mb-card .btn-row{gap:.45rem;flex-wrap:wrap}
+.mb-all{font-size:1rem}
+@media (max-width:480px){.mb-card{grid-template-columns:72px 1fr}.mb-card img,.mb-cover{width:72px}.mb-cover{height:116px;font-size:.7rem}}
