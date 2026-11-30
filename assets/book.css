@@ -56,3 +56,13 @@ sup.fn a:hover,sup.fn a:focus{background:var(--paper);text-decoration:underline}
 .mb-card .btn-row{gap:.45rem;flex-wrap:wrap}
 .mb-all{font-size:1rem}
 @media (max-width:480px){.mb-card{grid-template-columns:72px 1fr}.mb-card img,.mb-cover{width:72px}.mb-cover{height:116px;font-size:.7rem}}
+.inline-promo{display:flex;gap:1rem;align-items:flex-start;margin:2rem 0;padding:1rem 1.1rem;background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--gold);font-size:1rem;line-height:1.45}
+.inline-promo img{flex:0 0 auto;width:64px;height:auto;box-shadow:0 3px 10px rgba(11,31,74,.25)}
+.inline-promo p{margin:.25rem 0}
+.inline-promo .eyebrow{margin:0}
+.gm-signup{margin:2.2rem 0 1rem;padding:1.4rem 1.3rem;background:var(--paper);border:1px solid var(--rule)}
+.gm-signup .h-small{margin:.2rem 0 .4rem}
+.gm-signup>p{font-size:1.02rem;margin:0 0 1rem}
+.gm-signup .form label{font-size:.95rem}
+.gm-signup .checkrow{display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.95rem}
+@media print{.inline-promo,.gm-signup,.more-books{display:none!important}}
