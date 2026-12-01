@@ -313,7 +313,7 @@
   var sd = $("dialog.search"), sinput = sd ? $("input", sd) : null, sres = sd ? $(".s-results", sd) : null, loaded = false;
   function loadIndex(cb) {
     if (loaded || window.SEARCH_INDEX) { loaded = true; cb(); return; }
-    var s = document.createElement("script"); s.src = window.SITE_BASE + "assets/search-index.js";
+    var s = document.createElement("script"); s.src = window.SITE_BASE + (FOLSITE ? "far-off-land/search-index.js" : "assets/search-index.js");
     s.onload = function () { loaded = true; cb(); }; document.head.appendChild(s);
   }
   function href(slug) {
