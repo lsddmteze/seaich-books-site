@@ -107,6 +107,36 @@
      "value": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
     }
    ]
+  },
+  {
+   "source": "/podcast/feed.xml",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/rss+xml; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=900"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
+  },
+  {
+   "source": "/audio/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    },
+    {
+     "key": "Access-Control-Allow-Origin",
+     "value": "*"
+    }
+   ]
   }
  ],
  "redirects": [
@@ -554,6 +584,36 @@
   {
    "source": "/the-great-mystery/chapter-0",
    "destination": "/the-great-mystery/introduction",
+   "permanent": true
+  },
+  {
+   "source": "/podcasts",
+   "destination": "/podcast",
+   "permanent": true
+  },
+  {
+   "source": "/listen",
+   "destination": "/podcast",
+   "permanent": true
+  },
+  {
+   "source": "/audio",
+   "destination": "/podcast",
+   "permanent": true
+  },
+  {
+   "source": "/understanding-mormonism/podcast",
+   "destination": "/podcast",
+   "permanent": true
+  },
+  {
+   "source": "/feed",
+   "destination": "/podcast/feed.xml",
+   "permanent": true
+  },
+  {
+   "source": "/rss",
+   "destination": "/podcast/feed.xml",
    "permanent": true
   }
  ]

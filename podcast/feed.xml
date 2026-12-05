@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Understanding Mormonism: The Podcast</title>
+<link>https://eugeneseaich.com/podcast</link>
+<atom:link href="https://eugeneseaich.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language>
+<copyright>© 2026 Eugene Seaich Estate and Eric Hendrickson</copyright>
+<description>A free podcast on Latter-day Saint belief and its biblical foundations: grace and works, salvation and reward, the temple, baptism for the dead, deification, the three degrees of glory, union with Christ and the Spirit of God. A companion to Understanding Mormonism by Eugene Seaich (1925–2006), available on Kindle at https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20. The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints.</description>
+<itunes:summary>A free podcast on Latter-day Saint belief and its biblical foundations: grace and works, salvation and reward, the temple, baptism for the dead, deification, the three degrees of glory, union with Christ and the Spirit of God. A companion to Understanding Mormonism by Eugene Seaich (1925–2006), available on Kindle at https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20. The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints.</itunes:summary>
+<itunes:subtitle>Latter-day Saint belief and its biblical foundations, from the writings of Eugene Seaich</itunes:subtitle>
+<itunes:author>Seaich Legacy Publications</itunes:author>
+<itunes:owner><itunes:name>Seaich Legacy Publications</itunes:name><!--OWNER_EMAIL--></itunes:owner>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<image><url>https://eugeneseaich.com/img/podcast-cover-3000.jpg</url><title>Understanding Mormonism: The Podcast</title><link>https://eugeneseaich.com/podcast</link></image>
+<itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+<itunes:category text="Religion &amp; Spirituality"><itunes:category text="Religion"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<podcast:guid>bb16a985-5139-52ce-95b0-ff3f82fe8ce2</podcast:guid>
+<podcast:medium>podcast</podcast:medium>
+<podcast:locked>no</podcast:locked>
+<lastBuildDate>Sat, 05 Dec 2026 15:30:00 +0000</lastBuildDate>
+<item>
+<title>Episode 7: The Spirit of God: The Power That Fills All Things</title>
+<itunes:title>The Spirit of God: The Power That Fills All Things</itunes:title>
+<itunes:episode>7</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<link>https://eugeneseaich.com/podcast/spirit-of-god</link>
+<guid isPermaLink="false">eugeneseaich-podcast-ep07</guid>
+<pubDate>Sat, 05 Dec 2026 15:07:00 +0000</pubDate>
+<description><![CDATA[<p>What is the Spirit of God, and how is the gift of the Holy Ghost received? Free episode 7 of the Understanding Mormonism podcast, on the Spirit, the Godhead and D&amp;C 88.</p><p>Read the book behind this episode: <a href="https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20">Understanding Mormonism by Eugene Seaich on Kindle</a> ($6.99), or in <a href="https://www.amazon.com/dp/B0HRTGRRN3?tag=seaichlegacy-20">paperback</a>. Chapters 10, 21 cover this subject in full.</p><p>Episode page, chapter summaries and questions: <a href="https://eugeneseaich.com/podcast/spirit-of-god">https://eugeneseaich.com/podcast/spirit-of-god</a></p><p>The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints. As an Amazon Associate the publisher earns from qualifying purchases.</p>]]></description>
+<itunes:summary>What is the Spirit of God, and how is the gift of the Holy Ghost received? Free episode 7 of the Understanding Mormonism podcast, on the Spirit, the Godhead and D&amp;C 88.</itunes:summary>
+<enclosure url="https://eugeneseaich.com/audio/podcast/ep07-spirit-of-god.mp3" length="14539658" type="audio/mpeg"/>
+<itunes:duration>898</itunes:duration>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episode 6: Union with Christ: Dying and Rising with Him</title>
+<itunes:title>Union with Christ: Dying and Rising with Him</itunes:title>
+<itunes:episode>6</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<link>https://eugeneseaich.com/podcast/union-with-christ</link>
+<guid isPermaLink="false">eugeneseaich-podcast-ep06</guid>
+<pubDate>Sat, 05 Dec 2026 15:06:00 +0000</pubDate>
+<description><![CDATA[<p>What does it mean to be “in Christ” and to die and rise with him? Free episode 6 of the Understanding Mormonism podcast, on baptism, the Atonement and union with Christ.</p><p>Read the book behind this episode: <a href="https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20">Understanding Mormonism by Eugene Seaich on Kindle</a> ($6.99), or in <a href="https://www.amazon.com/dp/B0HRTGRRN3?tag=seaichlegacy-20">paperback</a>. Chapters 9, 18, 19 cover this subject in full.</p><p>Episode page, chapter summaries and questions: <a href="https://eugeneseaich.com/podcast/union-with-christ">https://eugeneseaich.com/podcast/union-with-christ</a></p><p>The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints. As an Amazon Associate the publisher earns from qualifying purchases.</p>]]></description>
+<itunes:summary>What does it mean to be “in Christ” and to die and rise with him? Free episode 6 of the Understanding Mormonism podcast, on baptism, the Atonement and union with Christ.</itunes:summary>
+<enclosure url="https://eugeneseaich.com/audio/podcast/ep06-union-with-christ.mp3" length="15531524" type="audio/mpeg"/>
+<itunes:duration>960</itunes:duration>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episode 5: The Three Degrees of Glory</title>
+<itunes:title>The Three Degrees of Glory</itunes:title>
+<itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<link>https://eugeneseaich.com/podcast/three-degrees-of-glory</link>
+<guid isPermaLink="false">eugeneseaich-podcast-ep05</guid>
+<pubDate>Sat, 05 Dec 2026 15:05:00 +0000</pubDate>
+<description><![CDATA[<p>What are the celestial, terrestrial and telestial kingdoms? Free episode 5 of the Understanding Mormonism podcast, with the Bible and early Christian sources Seaich cites.</p><p>Read the book behind this episode: <a href="https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20">Understanding Mormonism by Eugene Seaich on Kindle</a> ($6.99), or in <a href="https://www.amazon.com/dp/B0HRTGRRN3?tag=seaichlegacy-20">paperback</a>. Chapters 13 cover this subject in full.</p><p>Episode page, chapter summaries and questions: <a href="https://eugeneseaich.com/podcast/three-degrees-of-glory">https://eugeneseaich.com/podcast/three-degrees-of-glory</a></p><p>The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints. As an Amazon Associate the publisher earns from qualifying purchases.</p>]]></description>
+<itunes:summary>What are the celestial, terrestrial and telestial kingdoms? Free episode 5 of the Understanding Mormonism podcast, with the Bible and early Christian sources Seaich cites.</itunes:summary>
+<enclosure url="https://eugeneseaich.com/audio/podcast/ep05-three-degrees-of-glory.mp3" length="13675634" type="audio/mpeg"/>
+<itunes:duration>844</itunes:duration>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episode 4: Salvation and Reward: Two Words, Two Destinies</title>
+<itunes:title>Salvation and Reward: Two Words, Two Destinies</itunes:title>
+<itunes:episode>4</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<link>https://eugeneseaich.com/podcast/salvation-and-reward</link>
+<guid isPermaLink="false">eugeneseaich-podcast-ep04</guid>
+<pubDate>Sat, 05 Dec 2026 15:04:00 +0000</pubDate>
+<description><![CDATA[<p>Are Latter-day Saints saved by grace or by works? Free episode 4 of the Understanding Mormonism podcast, on Eugene Seaich’s distinction between salvation and reward.</p><p>Read the book behind this episode: <a href="https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20">Understanding Mormonism by Eugene Seaich on Kindle</a> ($6.99), or in <a href="https://www.amazon.com/dp/B0HRTGRRN3?tag=seaichlegacy-20">paperback</a>. Chapters 2, 12, 14 cover this subject in full.</p><p>Episode page, chapter summaries and questions: <a href="https://eugeneseaich.com/podcast/salvation-and-reward">https://eugeneseaich.com/podcast/salvation-and-reward</a></p><p>The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints. As an Amazon Associate the publisher earns from qualifying purchases.</p>]]></description>
+<itunes:summary>Are Latter-day Saints saved by grace or by works? Free episode 4 of the Understanding Mormonism podcast, on Eugene Seaich’s distinction between salvation and reward.</itunes:summary>
+<enclosure url="https://eugeneseaich.com/audio/podcast/ep04-salvation-and-reward.mp3" length="12121222" type="audio/mpeg"/>
+<itunes:duration>747</itunes:duration>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episode 3: Deification: Sharing in God’s Nature</title>
+<itunes:title>Deification: Sharing in God’s Nature</itunes:title>
+<itunes:episode>3</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<link>https://eugeneseaich.com/podcast/deification-sharing-in-gods-nature</link>
+<guid isPermaLink="false">eugeneseaich-podcast-ep03</guid>
+<pubDate>Sat, 05 Dec 2026 15:03:00 +0000</pubDate>
+<description><![CDATA[<p>Did early Christians teach that humans can become like God? Free episode 3 of the Understanding Mormonism podcast, on theosis and Latter-day Saint exaltation.</p><p>Read the book behind this episode: <a href="https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20">Understanding Mormonism by Eugene Seaich on Kindle</a> ($6.99), or in <a href="https://www.amazon.com/dp/B0HRTGRRN3?tag=seaichlegacy-20">paperback</a>. Chapters 20, 21, 22 cover this subject in full.</p><p>Episode page, chapter summaries and questions: <a href="https://eugeneseaich.com/podcast/deification-sharing-in-gods-nature">https://eugeneseaich.com/podcast/deification-sharing-in-gods-nature</a></p><p>The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints. As an Amazon Associate the publisher earns from qualifying purchases.</p>]]></description>
+<itunes:summary>Did early Christians teach that humans can become like God? Free episode 3 of the Understanding Mormonism podcast, on theosis and Latter-day Saint exaltation.</itunes:summary>
+<enclosure url="https://eugeneseaich.com/audio/podcast/ep03-deification-sharing-in-gods-nature.mp3" length="12916476" type="audio/mpeg"/>
+<itunes:duration>796</itunes:duration>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episode 2: The Temple and Baptism for the Dead</title>
+<itunes:title>The Temple and Baptism for the Dead</itunes:title>
+<itunes:episode>2</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<link>https://eugeneseaich.com/podcast/temple-and-baptism-for-the-dead</link>
+<guid isPermaLink="false">eugeneseaich-podcast-ep02</guid>
+<pubDate>Sat, 05 Dec 2026 15:02:00 +0000</pubDate>
+<description><![CDATA[<p>Why do Latter-day Saints baptize for the dead, and is the temple endowment ancient? Free episode 2 of the Understanding Mormonism podcast, with Eugene Seaich’s sources.</p><p>Read the book behind this episode: <a href="https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20">Understanding Mormonism by Eugene Seaich on Kindle</a> ($6.99), or in <a href="https://www.amazon.com/dp/B0HRTGRRN3?tag=seaichlegacy-20">paperback</a>. Chapters 24, 25 cover this subject in full.</p><p>Episode page, chapter summaries and questions: <a href="https://eugeneseaich.com/podcast/temple-and-baptism-for-the-dead">https://eugeneseaich.com/podcast/temple-and-baptism-for-the-dead</a></p><p>The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints. As an Amazon Associate the publisher earns from qualifying purchases.</p>]]></description>
+<itunes:summary>Why do Latter-day Saints baptize for the dead, and is the temple endowment ancient? Free episode 2 of the Understanding Mormonism podcast, with Eugene Seaich’s sources.</itunes:summary>
+<enclosure url="https://eugeneseaich.com/audio/podcast/ep02-temple-and-baptism-for-the-dead.mp3" length="16326011" type="audio/mpeg"/>
+<itunes:duration>1009</itunes:duration>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episode 1: Understanding Mormonism in Ten Minutes</title>
+<itunes:title>Understanding Mormonism in Ten Minutes</itunes:title>
+<itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<link>https://eugeneseaich.com/podcast/understanding-mormonism-in-ten-minutes</link>
+<guid isPermaLink="false">eugeneseaich-podcast-ep01</guid>
+<pubDate>Sat, 05 Dec 2026 15:01:00 +0000</pubDate>
+<description><![CDATA[<p>A ten-minute introduction to Latter-day Saint belief. Free episode 1 of the Understanding Mormonism podcast, a companion to Eugene Seaich’s book on grace and works.</p><p>Read the book behind this episode: <a href="https://www.amazon.com/dp/B0HRTC6LPK?tag=seaichlegacy-20">Understanding Mormonism by Eugene Seaich on Kindle</a> ($6.99), or in <a href="https://www.amazon.com/dp/B0HRTGRRN3?tag=seaichlegacy-20">paperback</a>. Chapters 1, 2, 14 cover this subject in full.</p><p>Episode page, chapter summaries and questions: <a href="https://eugeneseaich.com/podcast/understanding-mormonism-in-ten-minutes">https://eugeneseaich.com/podcast/understanding-mormonism-in-ten-minutes</a></p><p>The audio in these episodes was produced with AI-generated voices. Not an official publication of The Church of Jesus Christ of Latter-day Saints. As an Amazon Associate the publisher earns from qualifying purchases.</p>]]></description>
+<itunes:summary>A ten-minute introduction to Latter-day Saint belief. Free episode 1 of the Understanding Mormonism podcast, a companion to Eugene Seaich’s book on grace and works.</itunes:summary>
+<enclosure url="https://eugeneseaich.com/audio/podcast/ep01-understanding-mormonism-in-ten-minutes.mp3" length="7198334" type="audio/mpeg"/>
+<itunes:duration>439</itunes:duration>
+<itunes:image href="https://eugeneseaich.com/img/podcast-cover-3000.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
