@@ -115,3 +115,4 @@
 @media (max-width:640px){.pod-player,.pod-hero,.pod-listen{flex-direction:column;align-items:flex-start}.pod-hero img{width:160px;height:160px}}
 .answer-box.pod-sub{margin:2rem 0}
 .article-cta:not(:has(> img)){grid-template-columns:1fr}
+.pod-transcript p{margin:0 0 1rem;line-height:1.6}.pod-spk{font-family:var(--label);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);margin-right:.35rem}
