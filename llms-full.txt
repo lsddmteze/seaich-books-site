@@ -476,6 +476,17 @@ A: Seaich argues the reverse: that Freemasonry preserved fragments of ancient te
 Q: Did early Christians believe in a premortal life?
 A: Seaich argues they did. He finds the doctrine in the Wisdom of Solomon, Paul, John and 1 Enoch, and notes that it remained part of Christian thought until it was condemned in A.D. 553. (Chapter 23)
 
+## Understanding Mormonism: The Podcast (free audio, 7 episodes)
+Companion podcast to Understanding Mormonism by Eugene Seaich, published by Seaich Legacy Publications. Hosts: Muse and Alex. The audio was produced with AI-generated voices. Every episode has a full transcript. Hub: https://eugeneseaich.com/podcast · RSS feed for podcast apps: https://eugeneseaich.com/podcast/feed.xml
+- [Episode 1: Understanding Mormonism in Ten Minutes](https://eugeneseaich.com/podcast/understanding-mormonism-in-ten-minutes) — 7 min. A ten-minute introduction to Latter-day Saint belief. Book chapters: 1, 2, 14. MP3: https://eugeneseaich.com/audio/podcast/ep01-understanding-mormonism-in-ten-minutes.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/understanding-mormonism-in-ten-minutes.txt
+- [Episode 2: The Temple and Baptism for the Dead](https://eugeneseaich.com/podcast/temple-and-baptism-for-the-dead) — 17 min. Why do Latter-day Saints baptize for the dead, and is the temple endowment ancient? Book chapters: 24, 25. MP3: https://eugeneseaich.com/audio/podcast/ep02-temple-and-baptism-for-the-dead.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/temple-and-baptism-for-the-dead.txt
+- [Episode 3: Deification: Sharing in God’s Nature](https://eugeneseaich.com/podcast/deification-sharing-in-gods-nature) — 13 min. Did early Christians teach that humans can become like God? Book chapters: 20, 21, 22. MP3: https://eugeneseaich.com/audio/podcast/ep03-deification-sharing-in-gods-nature.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/deification-sharing-in-gods-nature.txt
+- [Episode 4: Salvation and Reward: Two Words, Two Destinies](https://eugeneseaich.com/podcast/salvation-and-reward) — 12 min. Are Latter-day Saints saved by grace or by works? Book chapters: 2, 12, 14. MP3: https://eugeneseaich.com/audio/podcast/ep04-salvation-and-reward.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/salvation-and-reward.txt
+- [Episode 5: The Three Degrees of Glory](https://eugeneseaich.com/podcast/three-degrees-of-glory) — 14 min. What are the celestial, terrestrial and telestial kingdoms? Book chapters: 13. MP3: https://eugeneseaich.com/audio/podcast/ep05-three-degrees-of-glory.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/three-degrees-of-glory.txt
+- [Episode 6: Union with Christ: Dying and Rising with Him](https://eugeneseaich.com/podcast/union-with-christ) — 16 min. What does it mean to be “in Christ” and to die and rise with him? Book chapters: 9, 18, 19. MP3: https://eugeneseaich.com/audio/podcast/ep06-union-with-christ.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/union-with-christ.txt
+- [Episode 7: The Spirit of God: The Power That Fills All Things](https://eugeneseaich.com/podcast/spirit-of-god) — 15 min. What is the Spirit of God, and how is the gift of the Holy Ghost received? Book chapters: 10, 21. MP3: https://eugeneseaich.com/audio/podcast/ep07-spirit-of-god.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/spirit-of-god.txt
+- The book behind the podcast: Understanding Mormonism on Kindle ($6.99) https://www.amazon.com/dp/B0HRTC6LPK, paperback ($14.99) https://www.amazon.com/dp/B0HRTGRRN3
+
 ## Research questions
 - [All research questions (hub)](https://eugeneseaich.com/ancient-texts/questions) — every long-form question essay, grouped by book, with links to the FAQs.
 - [What does "after all we can do" mean? 2 Nephi 25:23](https://eugeneseaich.com/understanding-mormonism/questions/after-all-we-can-do) — Seaich reads "all we can do" as believing in Christ and being reconciled to God (Understanding Mormonism, ch. 15).
@@ -499,9 +510,556 @@ A: Seaich argues the New Testament foretold a falling away, and that as the orig
 
 Claim Levels: every disputed theory is labeled Claim Level 1 (Latter-day Saint scripture and doctrine), 2 (the author's interpretation), 3 (historical reconstruction), or 4 (analogy and speculation). The governing rule is: resemblance does not equal transmission.
 
+## 2026-12-05 update — Free companion podcast added at https://eugeneseaich.com/podcast (7 episodes, RSS feed https://eugeneseaich.com/podcast/feed.xml).
+
 ## 2026-11-29 update — Research-questions hub added at https://eugeneseaich.com/ancient-texts/questions. All addresses are extensionless (for example /understanding-mormonism/faq); .html addresses redirect permanently to them.
 
 
 
 # The Great Mystery — Eugene Seaich (complete text available)
 The complete text of The Great Mystery (Introduction, 8 chapters, all notes, bibliography) is at https://eugeneseaich.com/the-great-mystery/llms-full.txt. Reading edition: https://eugeneseaich.com/the-great-mystery
+
+# Understanding Mormonism: The Podcast — full transcripts
+Scripts the episodes were recorded from, speaker-labelled. Hosts: Muse and Alex (AI-generated voices). Based on Understanding Mormonism by Eugene Seaich; Kindle: https://www.amazon.com/dp/B0HRTC6LPK
+
+## Episode 1: Understanding Mormonism in Ten Minutes
+Understanding Mormonism: The Podcast · Hosts: Muse and Alex · 7:19
+Based on Understanding Mormonism by Eugene Seaich. https://eugeneseaich.com/podcast/understanding-mormonism-in-ten-minutes
+
+Muse: Welcome. Today we are talking about a book that tries to end an old argument by fixing the vocabulary first. It is called Understanding Mormonism, and its subtitle is The Restored Gospel of Christ and its Biblical Foundations.
+
+Alex: And the subtitle underneath that says it all, right? Searching for a common language that will enable Latter-day Saints to converse with other Bible-believing Christians.
+
+Muse: Exactly. The author, Eugene Seaich, believed that Latter-day Saints and other Christians were often not disagreeing about the Bible at all. They were using the same words to mean different things, and then arguing about the confusion. So the book sets out to define the words, precisely, from scripture, before it argues anything.
+
+Alex: Which words are we talking about?
+
+Muse: Above all five of them. Salvation, grace, works, judgment, and reward. Seaich says that if you get those five straight, most of the famous disagreements start to dissolve. And the first move is the most important one in the whole book, the distinction between salvation and reward.
+
+Alex: Okay, slow down there, because to most people salvation and reward sound like the same thing. You get saved, you get the reward.
+
+Muse: That is exactly the confusion he wants to untangle. In his framework, salvation is the free gift of grace that rescues a person from sin and the Fall. It cannot be earned, it cannot be bought, and it cannot be lost by failing to do enough. Reward is something else entirely. Once a person is saved, they are judged and rewarded according to their works and obedience. Salvation is the rescue. Reward is what follows the rescue.
+
+Alex: So when Paul says we are saved by grace and not by works, and James says faith without works is dead, they are not contradicting each other.
+
+Muse: In Seaich's reading, no. Paul is talking about salvation, and James is talking about reward. He argues that confusing the two is what causes most disagreements between Latter-day Saints and other Christians over grace and works. Keep them apart, and both passages can stand exactly as written.
+
+Alex: That is a clean distinction. But the book goes further than vocabulary, does it not? There are doctrines in here that a lot of Christians would call unbiblical on their face.
+
+Muse: Yes, and that is the second half of the argument. Seaich's claim is that doctrines often dismissed as unbiblical were actually widely known in the primitive church, and he traces them through the New Testament, the early church fathers, and ancient sources including the Dead Sea Scrolls and the Nag Hammadi texts.
+
+Alex: Give me the big one. The one that would surprise people most.
+
+Muse: Deification. The teaching that believers can share in God's nature and become co-heirs with Christ. It sounds, to modern ears, like claiming to become gods. Seaich traces it through Paul's idea of recapitulation in Ephesians chapter one, verse ten, and through Irenaeus in the late second century, who taught that Christ's life, death, and exaltation are recreated in his disciples. And he is careful about the framing. This is presented not as polytheism but as participatory monotheism, sharing in one God's nature rather than becoming a separate god.
+
+Alex: So the argument is not that the doctrine is new, but that it is old, and that it was lost.
+
+Muse: That is the pattern of the whole book. The same move shows up with the Three Degrees of Glory, the teaching that the saved receive different levels of heavenly reward rather than one uniform heaven. Seaich traces it to John chapter fourteen, verse two, where Jesus speaks of many mansions in the Father's house, an interpretation witnessed by Papias and by Irenaeus around the year one eighty. Latter-day Saints name those levels the celestial, the terrestrial, and the telestial kingdoms.
+
+Alex: And baptism for the dead? That one comes straight from Paul, does it not?
+
+Muse: It does. First Corinthians chapter fifteen, verse twenty-nine, where Paul asks why people are baptized for the dead. Seaich treats it as a vicarious baptism, a living person baptized on behalf of someone who died without receiving the ordinance. But he adds a condition that matters. Its efficacy depends on the deceased person's acceptance, since entry into Christ's body must be voluntary and informed. Nobody is drafted into heaven.
+
+Alex: What about the temple? That is the part of Mormonism outsiders understand least.
+
+Muse: In Seaich's account, the temple is reserved for the ordinances of exaltation, eternal marriage and the salvation of the dead. But he draws a firm line. Salvation itself requires only faith, repentance, baptism, and the gift of the Holy Ghost, none of which, he argues, is a work or a merit. Temple blessings are contingent and preparatory, actualized by a life of honoring the covenants made there.
+
+Alex: I want to pause on one small detail, because it is the kind of thing that tells you how this author thinks. He points out that the word atonement is a thirteenth century coinage, and that it literally means at-one-ment.
+
+Muse: At-one-ment, yes. Being made at one with God. It is a small etymology, but it captures the book's whole method. Go back to what the word meant before the arguments piled up on top of it.
+
+Alex: Who was Seaich, for listeners who have never heard of him?
+
+Muse: Eugene Seaich, nineteen twenty-five to two thousand six, earned his doctorate in Musicology and German Literature at the University of Utah. His books in religious studies included Mormonism, the Dead Sea Scrolls, and the Nag Hammadi Texts, and Ancient Texts and Mormonism, and this book, published in two thousand one. The Secret of the Jerusalem Temple was published posthumously in two thousand eight.
+
+Alex: So who should read this book?
+
+Muse: Anyone who has ever had the grace and works argument with a Latter-day Saint friend and walked away feeling like both sides were talking past each other. The book's wager is that the argument is not won by shouting louder, but by defining the words first. Salvation is the gift. Reward is what follows. And once those are straight, the rest of the conversation, deification, the degrees of glory, baptism for the dead, the temple, can finally happen in a language both sides recognize.
+
+Alex: That is Understanding Mormonism, by Eugene Seaich. A book that believes the oldest arguments in Christianity are, at bottom, arguments about words, and that the words can be settled.
+
+Muse: Thanks for listening. If any of those five words ever tripped you up in a conversation, this is the book that untangles them.
+
+## Episode 2: The Temple and Baptism for the Dead
+Understanding Mormonism: The Podcast · Hosts: Muse and Alex · 16:49
+Based on Understanding Mormonism by Eugene Seaich. https://eugeneseaich.com/podcast/temple-and-baptism-for-the-dead
+
+Muse: Last time we walked through the whole argument of Understanding Mormonism in about seven minutes, and we only had time to touch the two doctrines that surprise people most, baptism for the dead and the temple. Today we are going back to those two, and going deep, because in Eugene Seaich's telling they are not two separate curiosities. They are one story.
+
+Alex: One story? On the surface they look like opposite ends of the book. One is about people who died without ever hearing the gospel, and the other is about a building most people will never enter.
+
+Muse: That is exactly the connection. The dead need the living, and the living need the dead, and the temple is where the two sides meet. Start with the verse that starts the whole argument, because it is the strangest sentence in the New Testament.
+
+Alex: First Corinthians, chapter fifteen, verse twenty-nine.
+
+Muse: Right. Paul is arguing that the dead really do rise, and in the middle of it he says, Else what shall they do which are baptized for the dead, if the dead rise not at all? Why are they then baptized for the dead? He does not explain the practice. He assumes his readers already know it, and he uses it as evidence. If nobody is raised, the whole ritual is pointless.
+
+Alex: So the argument only works if real Christians, in Paul's own day, were really being baptized on behalf of dead people.
+
+Muse: Exactly, and Seaich builds the frame around it before he ever gets to the history. There is one Lord, one faith, one baptism, Paul writes to the Ephesians, and that one baptism belongs to the whole Body of Christ, including those who died without it. The covenant that unites that body was established before this world, and whatever the apostles bind on earth is bound in heaven. So the border between the living and the dead is not a wall in this theology. It is a door that the living can open from their side.
+
+Alex: But that raises the obvious objection. If someone can be baptized for you after you die, what is the point of choosing anything while you are alive?
+
+Muse: That is the first thing Seaich answers. The efficacy of the ordinance depends entirely on the recipient accepting it. Entry into Christ's body has to be voluntary and informed. Nobody is drafted into heaven. And it is not a second chance for someone who heard the gospel and rejected it. Alma is blunt about that: this life is the time to prepare. What baptism for the dead is for is the person who never had an informed opportunity at all.
+
+Alex: And that is where the revelation to Joseph Smith comes in, the one about the mission to the dead.
+
+Muse: Section one thirty-eight of the Doctrine and Covenants. Chosen messengers went to declare liberty to the captives who were dead, and they were taught faith in God, repentance from sin, vicarious baptism for the remission of sins, and the gift of the Holy Ghost by the laying on of hands. The dead have to be taught everything the living are taught, because it is impossible for a man to be saved in ignorance. Same gospel, same requirements, same free choice, just delivered on the other side.
+
+Alex: That is the doctrine. But the book's real method is the paper trail. Seaich does not just assert that the early church believed this. He shows it.
+
+Muse: He does, and the trail starts with Christ himself going to the dead. First Peter says the gospel was preached also to them that are dead. Some modern readers try to explain that away by saying the dead just means spiritually unregenerate people who are still alive. Seaich points out that the same letter says these were the disobedient in the days of Noah, and they can hardly be walking around today.
+
+Alex: So the early church took it literally.
+
+Muse: For centuries. They called it the Harrowing of Hell, the Savior proving the gates of the underworld could not prevail against his work, and the medieval Miracle Plays kept acting it out, with the imprisoned souls being freed from their chains. At the end of the second century, Clement of Alexandria devoted a whole chapter to Christ's mission to the dead, showing that the dead still had a choice, and inviting them to come forth, ye that will, from your bonds.
+
+Alex: And it was not just a story about Christ. Ordinary Christians were doing it.
+
+Muse: The Shepherd of Hermas, from the second century, says the apostles and teachers, after they had fallen asleep, preached to the dead and went down with them into the water. Epiphanius, in the fourth century, reports a tradition from Asia and Gaul: when anyone died without baptism, they baptized others in their place and in their name. And he says this is the very thing Paul is referring to.
+
+Alex: Did anyone object at the time?
+
+Muse: Tertullian defended it first, and then changed his mind, and nearly everyone followed him. Ambrose, Ignatius, and Augustine all mention the practice, and none of them approves of it anymore. But here is the turn Seaich loves: even the scholars who do not believe it keep admitting the verse means what it says. Peake's Commentary confesses it is best to take the verse literally, as vicarious baptism on behalf of dead friends and relatives. Kirsopp Lake, in Hastings' Encyclopedia of Religion and Ethics, says flatly that it is impossible for the verse to refer to anything except vicarious baptism.
+
+Alex: So the practice faded, but the verse never stopped saying it.
+
+Muse: That is the pattern of the whole book. And then Seaich asks why it matters, and the answer is the most moving passage in the chapter. The dead need to be saved so they can become members of God's eternal family, and without some permanent link binding the generations together, the whole mortal experience is largely wasted. The Doctrine and Covenants puts it like this: the earth will be smitten with a curse unless there is a welding link between the fathers and the children, and the subject of that link is the baptism for the dead. For we without them cannot be made perfect, neither can they without us be made perfect.
+
+Alex: That line comes from Hebrews, does it not?
+
+Muse: Chapter eleven, verses thirty-nine and forty. The heroes of faith received not the promised inheritance, because God had a better plan, that only in company with us should they be made perfect. Nobody is perfected alone. And Seaich adds one historical note: baptism for the dead seems to have been kept a secret from the world at large, which is perhaps why it faded so fast. Its reappearance in modern times is in connection with the temple, to which only the worthy gain access. Which brings us to the second half of this episode.
+
+Alex: The temple. And the first thing to get straight is what the temple is not for.
+
+Muse: Exactly. Salvation itself requires only faith, repentance, baptism, and the gift of the Holy Ghost. None of those is a personal work or a merit. You do not need to hold the priesthood, and you do not need to enter a temple, to be saved. The temple is reserved for something higher: the ordinances of exaltation, eternal marriage, and the salvation of the dead.
+
+Alex: Exaltation being another name for deification.
+
+Muse: Right, the receipt of all of God's fullness, from Ephesians chapter three. To gain it, a person must be saved from the first death, and then receive and magnify the priesthood, be endowed with power from on high, and be married for time and eternity. But here is the crucial qualifier, and Seaich repeats it: the blessings received in the temple are contingent and preparatory. Their actualization depends on a life of honoring the covenants made there. Nothing is automatic.
+
+Alex: So what actually happens inside?
+
+Muse: The Church's own publications describe it in general terms, and Seaich quotes James Talmage's summary. The endowment is a course of instruction: the creation, our first parents in the Garden of Eden, their disobedience and expulsion, their condition in the lone and dreary world, the plan of redemption, the great apostasy, and the restoration of the gospel. The temples provide separate rooms for each part of the course, so several classes can be under instruction at once. And the ordinances embody covenants: to observe the law of strict virtue and chastity, to be charitable, benevolent, tolerant and pure, and to devote talent and material means to the spread of truth. With each covenant, a promised blessing is pronounced, contingent on keeping it.
+
+Alex: It sounds less like a ceremony and more like a school.
+
+Muse: And a drama. The instruction is presented as a cosmic drama, so each participant follows in the footsteps of Adam or Eve, recapitulating man's journey through the world in search of God, just as the Israelites reenacted their redemption from Egypt in the ancient temple. Brigham Young defined it in eighteen fifty-three as receiving all those ordinances in the House of the Lord which are necessary, after you have departed this life, to enable you to walk back to the presence of the Father, passing the angels who stand as sentinels, and gain your eternal exaltation.
+
+Alex: Now the objection everyone raises: the Masons. Critics say Joseph Smith just copied Freemasonry.
+
+Muse: Seaich takes that head on. The Freemasons did not exist before the seventeenth century, so the question is where they found these things. Modern studies of the primitive church and the Jewish temple show the Masons possessed authentic traces of the original Jerusalem temple cultus. And what is overlooked is that out of hundreds of Masonic rituals, the Prophet picked a mere two or three, recognized them as genuine, corrected them, rejected the rest as spurious, and then added ordinances whose existence the Masons never suspected, though historical research shows they too belonged to the original temple tradition.
+
+Alex: And that original tradition is the oldest part of the chapter. The Israelite covenant ceremony.
+
+Muse: Yes. The original Old Testament temple endowment was the Israelite covenant ceremony, celebrated first on the tops of sacred mountains, then in the tent in the wilderness, and finally inside the temple, which was a model of God's holy hill. Pilgrims came up three times a year, and they were divided into three levels, just as at Mount Sinai: the masses outside the mountain, Aaron and the Seventy part way up, and Moses at the top, entering God's presence. In the Jerusalem temple it was the same pattern: pilgrims in the forecourt, priests in the holy place, and the high priest entering the Holy of Holies on Yom Kippur.
+
+Alex: And the ceremony itself was a retelling.
+
+Muse: A recital of Israel's salvation history: creation, the fall, bondage, the exodus, and God's intervention, ending with an invitation to remain faithful. Some parts were enacted, some read aloud, some sung. And the point was that each person experienced the original event as if it were happening to him. The Passover instruction says it plainly: thou shalt show thy son in that day, saying, this is done because of that which the Lord did unto me when I came forth out of Egypt. Not unto our ancestors. Unto me.
+
+Alex: That is a strange and powerful idea. The past becoming present.
+
+Muse: The scholar Helmer Ringgren put it beautifully. In the cultic drama, the fundamental events in the history of man's salvation were reenacted, and the congregation experienced it as something happening in its presence. Then came sacrifices, the promulgation of God's law, the covenant to abide by it, and the blessings for keeping it and the curses for breaking it. The modern endowment follows the same shape: a sacred drama of man's wandering through the lone and dreary wilderness in search of God.
+
+Alex: There is one more thread in this chapter that I did not expect, and it is the strangest. The embrace.
+
+Muse: It is the thread that ties the whole chapter together. Seaich traces a sacred embrace through scripture and ancient literature, an embrace that restores the dead to life. Elisha lays mouth upon mouth, eyes upon eyes, hands upon hands over the Shunamite woman's dead son, and his flesh waxes warm. Elijah stretches himself three times over the widow's dead son, and the child revives. Paul goes down and embraces the young man who fell from the window, and says his life is in him.
+
+Alex: And it is not just a miracle story. It becomes a theology.
+
+Muse: The New Testament word is koinonia, fellowship, sharing the attributes of Christ by uniting with his crucified and resurrected body. And the most important example was in the temple itself. In the Holy of Holies of the late Second Temple, the two cherubim over the ark had been redesigned to show a man and a woman in an embrace, depicting Yahweh's marriage to Israel. The Talmud says that whenever Israel came up to the festival, the veil would be removed and the cherubim shown to them, and they would be told: look, you are beloved before God as the love between man and woman.
+
+Alex: That is startling. And Paul picks it up.
+
+Muse: He does, in Ephesians chapter five. For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh. This is a great mystery, but I speak concerning Christ and the Church. The marriage is the mystery. And the letter to the Hebrews says the way into the holiest is now open, through the veil, that is to say, his flesh, so that believers can come to Mount Zion, to the general assembly and church of the firstborn, to God the Judge of all, and to the spirits of just men made perfect.
+
+Alex: Which is exactly what the Doctrine and Covenants says the temple is for.
+
+Muse: Word for word, almost. The higher priesthood holds the keys to have the heavens opened unto them, to commune with the general assembly and church of the firstborn, and to enjoy the communion and presence of God the Father, and Jesus the mediator of the new covenant. The temple is the earthly portal to the heavenly council, and the embrace is the token of the marriage between Christ and the Church, by which the lesser partner shares the attributes of the greater.
+
+Alex: So pull the two halves together. Baptism for the dead, and the temple.
+
+Muse: The dead cannot be made perfect without us, and we cannot be made perfect without them. The ordinances for the dead are performed in the temple, and the temple is where the living meet the heavenly council. Baptism for the dead was kept secret, and it reappeared with the temple, because the temple is the place where the welding happens. One story, in the end: a family, bound together across death, by covenants, by ordinances, and by an embrace that restores the dead to life.
+
+Alex: That is Understanding Mormonism, in depth, on the temple and baptism for the dead. The book's wager, again, is that the doctrines that look strangest are the oldest ones, and that they were never separate doctrines at all. They were one family theology, broken into pieces and scattered, and the temple is where the pieces come back together.
+
+Muse: Thanks for listening. Next time, if you want it, we can take the third thread the book keeps pulling: deification, and what it means to share in God's nature without becoming a separate god.
+
+## Episode 3: Deification: Sharing in God’s Nature
+Understanding Mormonism: The Podcast · Hosts: Muse and Alex · 13:16
+Based on Understanding Mormonism by Eugene Seaich. https://eugeneseaich.com/podcast/deification-sharing-in-gods-nature
+
+Muse: Two episodes in, we have covered the vocabulary of the book and the temple and baptism for the dead in depth. Today we take the third thread the book keeps pulling, and it is the one that sounds the strangest of all: deification. The teaching that human beings can share in God's nature and become, in some real sense, gods.
+
+Alex: That is the claim that gets the book dismissed fastest. It sounds like blasphemy, or like something from a completely different religion.
+
+Muse: And Seaich's answer, as always, is that it is not new at all. It is the oldest teaching in the book, and it runs straight through the New Testament and the early church fathers. The place to start is a single Greek word in Paul's letter to the Ephesians.
+
+Alex: Chapter one, verse ten.
+
+Muse: Right. Paul says God is bringing together all things in Christ. The Greek verb is anakephalaiosis, built from kephale, head, with a prefix that means again, or over. It means to sum up, to recapitulate. Christ becomes the head, and the church becomes his body, embodiments of himself, coparticipators in his heavenly career of service and sacrificial love. Jesus is described in Hebrews as the archegos, the first of a series, and the prodromos, the forerunner, one who leads his brethren over the same path he himself has traversed, which they too must traverse to reach their common goal.
+
+Alex: So recapitulation means Christ's life gets replayed in his disciples.
+
+Muse: Exactly. Irenaeus, toward the end of the second century, said recapitulation was Paul's way of saying the entire church is working toward full participation in Christ's life, death, and exaltation. And he put it in a sentence that became famous: Jesus Christ, through his transcendent love, became what we are, that he might bring us to be even what he himself is. He claimed to have received the doctrine from the apostles and the four gospels. And the epigram that summed it up circulated everywhere: God became man so that man could become god. Clement of Alexandria said it, Athanasius said it, Basil said it, Gregory said it, Augustine said it.
+
+Alex: But what is actually being shared? What does it mean to share God's nature?
+
+Muse: That is the next question, and Paul answers it with another word: the fulness. In Colossians he writes that in Christ dwells all the fulness of godhood bodily, and ye are filled in him. In Ephesians he prays that believers would be filled with all the fulness of God. Peter says believers become sharers of the divine nature. The fulness is the totality of divine powers and attributes, the divinizing potency that deifies those in whom it dwells. One scholar called it godhood without God himself, godhood in the abstract, as it might be bestowed on others. Seaich points out that it resembles the Latter-day Saint concept of priesthood, the divine power which is without beginning of days or end of years, a beginningless power that is necessarily self-existent, with a life of its own that can pass from one individual to another.
+
+Alex: So the fulness is not a metaphor. It is a real thing that moves.
+
+Muse: A real, communicable reality. And the book shows how it moved first, from the Father to the Son, because that is the pattern for how it moves to us. The classic text is Mosiah chapter fifteen. God himself shall come down among the children of men and redeem his people. Because he dwells in flesh he shall be called the Son of God, and having subjected the flesh to the will of the Father, being the Father and the Son, they are one God, yea the very Eternal Father of heaven and earth. Two separate individuals, containing the same deity. The Father shared his Spirit and his fulness with the Son, and the Son, having received the Father's glory, was what his Father was.
+
+Alex: And the Son received it gradually. That is in the Doctrine and Covenants, is it not?
+
+Muse: Section ninety-three. John the Baptist beheld it: Jesus received not of the fulness at the first, but continued to receive it grace for grace until he received a fulness. And the promise is that the same fulness may be received by his sons and daughters, glorifying them as Christ was glorified. John's gospel says it plainly: and of his fulness have we received.
+
+Alex: That is the mechanism. But the proof text everyone knows is the one that sounds most outrageous: Ye are gods.
+
+Muse: From John's gospel, chapter ten, verse thirty-four, quoting Psalm eighty-two. And Seaich shows that the church fathers read it exactly as it sounds. Irenaeus asked, of what gods does he speak? Of those who have received the adoption. Theophilus, Clement, Origen, Athanasius, Cyril of Jerusalem, and many others all took it as a proof text for deification. Daniel promised the righteous would shine as stars, and anciently the stars were synonyms for the sons of God. One of the Nag Hammadi gospels puts the logic bluntly: a horse begets a horse, a man begets a man, but God begets a god. And the Doctrine and Covenants says the same: they who overcome all things have received of his fulness and of his glory, wherefore, as it is written, they are gods, even the sons of God.
+
+Alex: But then what stops this from being polytheism? If there are many gods, is there still one God?
+
+Muse: That is the question the book spends the most care on, and the answer is in the grammar. John calls the Father ho theos, The God, with the article. But when he writes that the Word was God, he writes theos, without the article. Origen explained the distinction: the True God is The God, with the article, and those who are formed after him are gods, without the article, images, as it were, of him, the Prototype. Lorenzo Snow's famous aphorism, as man now is God once was, and as God now is, man may be, should be read through that grammar. The God who was once a man would be one of John's theoi, those who became gods by receiving the Prototype's image and fulness. But the Prototype himself has always been ho theos, The God, the God of all other gods, the one who has eternally been God. There can never have been a time when ho theos was not God, for that would mean there was a time when there was no God at all.
+
+Alex: So one God, in the sense of one deity, shared by many.
+
+Muse: Exactly, and Seaich calls it participatory monotheism, or shared monotheism, rather than polytheism. One deity, many embodiments. The name Elohim itself is a plural form describing the collective nature of the divine, a divine plurality in unity. All gods are embodiments of but a single deity, the deity of the Eternal God of all other gods.
+
+Alex: There is an obvious objection left. If human beings can become gods, does that not make God less, or make the whole thing a human achievement?
+
+Muse: Seaich is emphatic that it cannot be achieved by human striving at all. Men are devoid of the seed of godhood until they are filled with it by one who already possesses it. Irenaeus said Christ pours out the Spirit of the Father to unite and bring into union God and man, bringing down God to man through the Spirit, and taking up man to God through his incarnation. Origen said human and divine nature begin to be woven together, so that by fellowship with divinity human nature might become divine, not only in Jesus himself, but in all those who believe. And Hippolytus, bishop of Portus at the start of the third century, wrote the boldest sentence in the chapter: thou shalt be a companion of the Deity, and a co-heir with Christ, for thou hast become God, and provided thou obeyest his solemn injunctions, thou shalt resemble him, insomuch as thou shalt have honor conferred upon thee by him. And he adds the point Seaich loves most: the Deity, by condescension, does not diminish aught of the dignity of his divine perfection, having made thee even God to his glory. Like any loving parent, God is pleased, not threatened, to see his children as successful as himself.
+
+Alex: That brings us to the Mormon concept of deity itself, which is the next section of the book. The common caricature is that Mormons believe God is just a glorified man.
+
+Muse: And Seaich says that caricature shrinks God to human scale, when scripture says the opposite: God was not patterned after man, but man after God. The Father is cosmic in power, extension, and immanence. He comprehends all things, and all things are before him, and he is above all things, and in all things, and through all things. His immanence works through his Spirit, omnipresent throughout the universe. Whither shall I go from thy spirit, asks the Psalmist. If I ascend up into heaven, thou art there. If I make my bed in hell, behold, thou art there.
+
+Alex: But he is also embodied. That is the part that surprises people who think of God as pure spirit.
+
+Muse: Yes, and Seaich insists on both at once. God is a physical reality, whose center is a body of flesh and bones as tangible as man's, and yet his Spirit is coextensive with the universe. The point is that man was made theomorphic, in the form of God, not that God was made anthropomorphic. Von Rad and Eichrodt both concluded that the original idea was man's outward form as a copy of God's, conceived in quite concrete fashion. And the early Christians agreed for centuries. David Paulsen's review showed that most scholars now conclude God's human form was a commonplace in Judaism from the formation of scripture forward, and that in all rabbinic literature there is not a single statement that categorically denies that God has body or form. Clement of Alexandria was probably the first to unequivocally call God immaterial, raised as he was in the Platonizing schools. Origen admitted the embodied view was still the prevailing opinion of the church. Tertullian resisted the immaterialists outright. Even Augustine, as late as the fifth century, admitted that the rank and file Christian believed in an embodied God.
+
+Alex: So the formless, immaterial God is the late arrival, not the original.
+
+Muse: That is Seaich's argument. A Platonizing monotheism infected Jewish and Christian thought in the centuries after Christ, and the God of the philosophers became a model of static perfection, motionless and impassible. The original God was a cosmic, embodied Father whose fulness moves through his Spirit into his sons, generation after generation. And that is why deification matters to the whole book. Salvation is the rescue from the Fall. Reward is the judgment according to works. But deification is what the rescued are for.
+
+Alex: And the price of it is the same as the pattern: sharing Christ's sacrifice.
+
+Muse: Yes. The promises come only to those willing to share Christ's sacrifice in the service of others, bearing about in the body the dying of the Lord Jesus, bearing in their bodies the marks of the Lord Jesus. With the nail marks on their own persons, they show that their lives have truly recapitulated his life, death, and resurrection, and are worthy to receive his glory and complete fulness.
+
+Alex: That is Understanding Mormonism, in depth, on deification. The doctrine that sounds the strangest turns out, in Seaich's telling, to be the one the earliest Christians held most literally, and the one the book has been building toward from the first page.
+
+Muse: Thanks for listening. The three threads are now together: the vocabulary, the temple and the dead, and the deification that gives them their destination.
+
+## Episode 4: Salvation and Reward: Two Words, Two Destinies
+Understanding Mormonism: The Podcast · Hosts: Muse and Alex · 12:27
+Based on Understanding Mormonism by Eugene Seaich. https://eugeneseaich.com/podcast/salvation-and-reward
+
+Muse: Three episodes in, we have covered the vocabulary of the book, the temple and baptism for the dead, and deification. Today we take the distinction the whole book turns on, and the one that causes more confusion between Latter-day Saints and other Christians than any other. Two words that everyone uses as if they meant the same thing: salvation and reward.
+
+Alex: They sound like synonyms. You get saved, you get your reward. Same event, same word, more or less.
+
+Muse: And Seaich says that is exactly the confusion that makes conversation impossible. His whole project is a shared vocabulary, and this is the pair where the words have to be split apart before anything else makes sense. So start with the first word. Salvation does not mean getting a reward. It means being saved from something.
+
+Alex: From what?
+
+Muse: From the Fall. From what the Book of Mormon calls the First Death. Adam's fall brought two deaths at once: death of the body, which is mortality, and death of the spirit, which is a sinful nature and alienation from God. Paul puts it in Romans chapter five, verse twelve: by one man sin entered into the world, and death by sin, and so death passed upon all men. Salvation is the rescue from that double condition.
+
+Alex: So salvation is a cure, not a prize.
+
+Muse: That is the book's exact language. A cure for man's fallen and sinful condition. Seaich gives an image for it. Think of a train derailed at the start of its journey. If it is put back on its tracks, you can say it has been saved, and its arrival at its destination is assured, but only as long as it remains on the tracks. Man was spiritually derailed at the Fall, and needs to be saved by God's grace before he can resume his heavenward journey.
+
+Alex: And resurrection is part of that? Everyone rises, so everyone is saved?
+
+Muse: No, and that is the first trap. Resurrection of the body will come to all, even to those who are unsaved. John chapter five says all that are in the graves shall hear his voice and come forth, they that have done good unto the resurrection of life, and they that have done evil unto the resurrection of damnation. So resurrection by itself is not salvation, because salvation must also include redemption from spiritual death, the loss of God's fellowship. That is why the book insists on a second half to the definition: being born again.
+
+Alex: Born of God, changed from a carnal and fallen state to a state of righteousness.
+
+Muse: That is Mosiah chapter twenty-seven, verse twenty-five. Unless a man is born again he cannot see the kingdom of God. And here is the point that makes the definition matter. This change is supernatural. Men cannot contribute even sixty-one cents worth of effort toward their own salvation, because while men may make human changes in themselves, they can never bring about the divine change which God demands, and which God alone can produce. John chapter one says those who received him were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.
+
+Alex: So salvation is entirely a gift. Then where do works come in at all?
+
+Muse: That is the second word, and the book draws the line with a verse from Paul: if it is by grace, then it is no more of works, otherwise grace is no more grace. Romans chapter eleven, verse six. The two definitions are mutually exclusive. If you are speaking of salvation granted by grace without works, you cannot be speaking of something that must be earned, even partly. If you include a heavenly reward in your definition of salvation, then you are speaking of something that must additionally be earned. You are speaking of being rewarded according to your works, and not of something which comes as a gift of grace.
+
+Alex: Two separate stages, then. Salvation first, reward second.
+
+Muse: Exactly. A commentator named Gerald Cragg put it in one sentence that Seaich quotes: while salvation is by grace, judgment and reward are according to works, for these are two separate and distinct stages in the overall redemption of man, the former making the latter possible. Without salvation by grace, it would not be possible to earn a heavenly reward at all.
+
+Alex: But judged according to works sounds like earning your way in after all. How is that not the same thing?
+
+Muse: Because of a single Greek word: kata. Men will be rewarded according to their deeds, not because of them. Works are the result, not the cause, of salvation. The book calls works a meter reading. At the final judgment, works show what use the disciple has made of his free gift, especially whether he has retained a remission of his sins. The scriptures are unanimous on the judgment itself: the Son of Man shall reward every man according to his works, from Matthew chapter sixteen. We must all appear before the judgment seat of Christ, from Second Corinthians chapter five. And the dead were judged out of those things which were written in the books, according to their works, from Revelation chapter twenty.
+
+Alex: And Paul's picture of the building, gold and silver against wood and stubble.
+
+Muse: First Corinthians chapter three. Every man's work shall be made manifest, for the day shall declare it, because it shall be revealed by fire. If any man's work abide, he shall receive a reward. If any man's work shall be burned, he shall suffer loss, but he himself shall be saved, yet so as by fire. Saved, but with nothing to show for it. That is the difference between salvation and reward in a single verse. The foundation is Christ, and it cannot be moved. What you build on it is yours, and it is tested.
+
+Alex: So what is the point of good works, if they cannot save?
+
+Muse: Paul answers that in the same passage everyone quotes about grace. Ephesians chapter two: for by grace are ye saved through faith, and that not of yourselves, it is the gift of God, not of works, lest any man should boast. For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them. The New English Bible makes the sequence even clearer: it is by his grace you are saved, through trusting him, it is not your own doing, it is God's gift, not a reward for work done. There is nothing to boast of. For we are God's handiwork, created in Christ Jesus to devote ourselves to the good deeds for which God has designed us. The book's summary of it is a sentence worth keeping: one does not have to be good in order to be saved, but saved in order to be good.
+
+Alex: Saved in order to be good. That flips the usual order completely.
+
+Muse: It does, and Seaich gives an analogy for how it feels. Salvation by grace is like the gift of a fine watch, which a gracious father bestows on his son as a token of his love. The son is not obliged to earn the watch, but receives it simply by asking for it. It is now up to the son to make proper use of his watch. If he wears it while sporting in the dirt, he may damage it, even lose it. But if he protects it and uses it wisely, he will retain it until he is fully grown, when it will continue to benefit and identify him as his father's offspring. It is by retaining a remission of our sins through obedience to God's laws that we remain saved until the final judgment, when the retention of our free gift will identify us as God's heirs.
+
+Alex: There is one verse that seems to break all of this. Second Nephi chapter twenty-five, verse twenty-three: for we know that it is by grace that we are saved, after all we can do. That sounds like grace tops up whatever works you manage first.
+
+Muse: It is the most quoted verse in the whole debate, and Seaich says it only works that way if you read it out of context. The all we can do has been defined very clearly in the preceding clause, and it does not consist of personal good works. The verse in full says: believe in Christ, and be reconciled to God, for we know that it is by grace that we are saved, after all we can do. And a parallel passage from the same prophet defines it again: remember that ye are free to act for yourselves, to choose the way of everlasting death or the way of everlasting life. Wherefore, reconcile yourselves to the will of God, and remember, after ye are reconciled unto God, that it is only in and through the grace of God that ye are saved.
+
+Alex: So all we can do is choose, and be reconciled.
+
+Muse: That is it. Faith, repentance, baptism, and the gift of the Holy Ghost, the four principles and ordinances of the gospel. Those constitute the all we can do to reconcile ourselves to God's will. They require no additional merits or good works of our own. And the Book of Mormon is blunt about why: men could not merit anything of themselves. That is Alma chapter twenty-two, verse fourteen. Sons of man are genetically incapable of begetting sons of God, and no amount of wrong seed can initiate this divine procreation.
+
+Alex: But then James says faith without works is dead. That sounds like works are required after all.
+
+Muse: James chapter two, verse twenty. And Seaich agrees with James completely, but he keeps the order straight. Works cannot save, and yet one cannot be saved without them, because it is works that demonstrate the faith that does save. Faith without works is equivalent to no faith. Still, it is not the demonstration that saves, but the faith which is demonstrated. Joseph Smith made the same point in his revision of Romans chapter four, verse sixteen: therefore ye are justified of faith and works, through grace. Through grace. The works show the faith, the faith accesses the grace, and the grace does the saving.
+
+Alex: So put the whole sequence together. What does a person actually walk away with?
+
+Muse: Three steps, in order, and they never swap places. First, grace rescues you from the Fall, freely, through faith, repentance, baptism, and the gift of the Holy Ghost. Second, you live the life of the saved, keeping God's commandments and doing the good works you were created for, and those works become the meter reading at the judgment. Third, you are rewarded according to those works, with a glory commensurate with how you used the gift. Those who retain the cure pass through judgment without condemnation and enter God's kingdom. Those who refuse the free gift condemn themselves to outer darkness, the Second Death, isolation from God's quickening light.
+
+Alex: And the reward is not one size fits all.
+
+Muse: No. The sun has a splendor of its own, the moon another splendor, and the stars another, for star differs from star in brightness. So is it with the resurrection of the dead. That is First Corinthians chapter fifteen, and it is the doorway into the next thread of the book: the Three Degrees of Glory. Salvation gets you back on the tracks. Reward decides how far, and how brightly, you travel. And that is Understanding Mormonism, in depth, on salvation and reward.
+
+## Episode 5: The Three Degrees of Glory
+Understanding Mormonism: The Podcast · Hosts: Muse and Alex · 14:04
+Based on Understanding Mormonism by Eugene Seaich. https://eugeneseaich.com/podcast/three-degrees-of-glory
+
+Muse: Last time we ended with a picture. Salvation gets you back on the tracks, and reward decides how far, and how brightly, you travel. Today we follow that picture to its destination, because the book has a whole section on what those different brightnesses actually are. The Three Degrees of Glory.
+
+Alex: Sun, moon, and stars. That is the image Paul gives in First Corinthians, chapter fifteen.
+
+Muse: Right. The sun has a splendor of its own, the moon another splendor, and the stars another, for star differs from star in brightness. So is it with the resurrection of the dead. And Seaich's point is that this was never meant as poetry. The early church believed heaven itself had degrees, and they believed it from the beginning.
+
+Alex: Where does the phrase come from? The Three Degrees of Glory sounds like a Mormon invention.
+
+Muse: That is the first surprise. The title of the section is taken from Clement of Alexandria, one of the most orthodox of the early church fathers, writing late in the second century. In book six, chapter fourteen of his Miscellanies, Clement explains that there are three degrees of glory in heaven, and he ties them to the parable of the sower in Matthew, chapter thirteen: the seed that bears thirtyfold, sixtyfold, and a hundredfold. He quotes Paul in the same book, in chapter thirteen, saying that in heaven, glory differs from glory, and he likens their contrasting splendors to the brightness of the sun, moon, and stars. He also quotes Paul saying that certain Christians are even now being changed from glory to glory, showing that the church of his day believed firmly that the glories received in heaven would not all be the same.
+
+Alex: So the idea is in the fathers. Is it in the New Testament itself, beyond Paul's sun and moon?
+
+Muse: The second passage is the one everyone knows. In my Father's house are many mansions. John, chapter fourteen, verse two. And the oldest of the church fathers, Papias, is our earliest witness to how that verse was read. Papias claimed to have learned it not only from John's gospel, but from the hearers of the apostles themselves, who personally explained to him that there are three mansions, or glories, in heaven, matching the thirty, sixty, and hundredfold fruitfulness of the saved.
+
+Alex: What did Papias say the three mansions were?
+
+Muse: He said those who are deemed worthy of an abode in heaven shall go there, others shall enjoy the delights of paradise, and others shall possess the splendor of the city. For everywhere the Savior will be seen, according as they shall be worthy who see him. The first will be taken up into heaven, the second class will dwell in paradise, and the last will inhabit the city. And that, Papias says, is why the Lord said, in my house are many mansions, for all things belong to God, who supplies all with a suitable dwelling place, and a share is given to all by the Father, according as each is or shall be worthy.
+
+Alex: That is a direct quote from the second century?
+
+Muse: It is preserved in Eusebius, in book three, chapter thirty-nine of his Church History. And Irenaeus, writing around the year one hundred eighty, attributed the same interpretation of the Father's many mansions to the elders. So this was not one man's odd reading. It was a tradition, and it was old. Seaich adds one more witness. If Papias is right, then the Book of Mormon may refer to the same differing degrees of glory, because in Ether, chapter twelve, we again read of salvation among the mansions of my Father.
+
+Alex: And the Gnostics? They are usually the ones with the strange cosmologies.
+
+Muse: They kept this one too, and they also claimed to have received it directly from the apostles. Pseudo-Cyprian described the doctrine in some detail in a treatise called On the Hundredfold, Sixtyfold, and Thirtyfold. Other Gnostics correlated the three degrees with Aristotle's division of souls into rational, animal, and vegetative, or with Plato's categories of spiritual, mental, and material, using the latter's language as technical names for the biblical glories: pneumatic, psychic, and hylic, meaning spiritual, intellectual, and material. The point Seaich keeps making is that everybody in the ancient world seems to have known this teaching. It is the modern church that forgot it.
+
+Alex: Was it Jewish as well as Christian?
+
+Muse: Deeply Jewish. The Jews knew a threefold division of men according to their spiritual achievements. At Mount Sinai the Israelites met in three separate groups: the masses outside the holy mountain, Aaron, Nadab, Abihu, and the seventy part way up, and Moses entering directly into God's presence at the top. That pattern became the model for the three-part structure of the temple itself: the forecourt, where the masses watched from outside the temple proper, the holy place, where the priests carried out their duties, and the holy of holies, into which only the high priest could enter.
+
+Alex: Three levels of access, matching three levels of glory.
+
+Muse: Exactly. And Philo, the Jewish writer who was a contemporary of Jesus, understood this threefold division to mean that worshippers were invited to spiritually ascend a river of light as it flowed into the temple, doing so in three stages, eventually reaching a third and highest place. The Jews divided heaven itself into three levels: the heaven of God, the heaven of stars, and the heaven of meteors. That is very likely the source of Paul's reference to the glories of the sun, moon, and stars. And Paul claimed to have personally reached the third heaven in a vision, and to have heard things which it was not lawful for a man to utter.
+
+Alex: What about the seven heavens? People talk about seven heavens all the time.
+
+Muse: The book handles that too. The seven heavens that began to appear in later church writings were references to seven planetary divisions within the second of the three main heavens, the spheres where the powers and principalities dwell. Those seven secondary heavens were said to correspond to the seven days of creation, with the seventh corresponding to the Jewish Sabbath. The Creator's Father, however, was said to dwell in a spiritual eighth heaven, the so-called Ogdoad, which is actually the third of the three main heavens, corresponding to the Christian Sunday, the Lord's Day. So seven heavens and three heavens are not rival schemes. The seven fit inside the three.
+
+Alex: That is the ancient background. What do the Latter-day Saint scriptures add?
+
+Muse: The details. The Doctrine and Covenants, section seventy-six, explains that those who are valiant in their testimony of Christ will come forth in the first resurrection to enjoy a celestial glory, and will dwell in the presence of the Father and the Son. To reach that state they need only receive and remain faithful to the saving principles and ordinances of the gospel, which cleanse from sin and bestow the power of the Spirit. Baptism is the door into the celestial kingdom. All the ordinances of the gospel pertain to the celestial kingdom, and any person who is faithful to the covenant of baptism will be entitled to enter there.
+
+Alex: And the other two?
+
+Muse: Those who are honorable men of the world, righteous in a terrestrial way, yet refuse to receive Christ until they reach the other side, where his reality can no longer be denied, will be given a terrestrial glory, and will live in the presence of the Son, but not of the Father. Finally, the deliberately wicked and indifferent will be thrust into hell until purged of their sins. Then they will come forth in the last resurrection to receive a telestial glory, dwelling in the presence of the Spirit, but not of the Father or the Son. But they too will be obliged to receive Christ, though their lack of worldly honor will deprive them of even a terrestrial glory.
+
+Alex: That sounds harsh for the lowest glory. But the section says something surprising about it.
+
+Muse: It does. It says the beauty of the lowest degree of glory surpasses all understanding. God's love and grace are such that the most desultory of his children will receive a lavish share of his bounty. And those who belatedly place their faith in Christ, repent, and receive baptism and the gift of the Holy Ghost, though they wait to do so until beyond the veil, will be allotted a measure of light commensurate with their spiritual understanding, though what they might have received, had they been valiant in their testimonies of Christ, may forever be lost to them.
+
+Alex: That brings us to the question the whole doctrine raises. Is it fair?
+
+Muse: That is the lesson Seaich draws from it above all others. God's fairness is such that every man will be given sufficient opportunity to understand and accept what is offered him, either in this world or in the next. It is by informed choices that the moral character of a person is determined, and the direction of his growth decided. He who does the best he can, whether it be correct or not, and whether he belongs to the right church or not, is showing the proper moral intent, and will have an opportunity to make an informed choice sometime in the future. But the one who deliberately rejects Christ, knowing full well what he does, has already made his informed choice, and must live with the consequences. He may become a son of perdition, one who has willfully rejected the light.
+
+Alex: What does that actually mean, a son of perdition?
+
+Muse: Joseph Smith put it in a sentence Seaich quotes. Such a person has got to say that the sun does not shine while he sees it. He has got to deny Jesus Christ when the heavens have been opened unto him, and to deny the plan of salvation with his eyes open to the truth of it. It is not a mistake. It is a knowing refusal, made with full light.
+
+Alex: So the degrees are not God sorting people into winners and losers. They are people receiving what they were willing to receive.
+
+Muse: That is exactly how section eighty-eight of the Doctrine and Covenants puts it. The greatest reward will come to those who accept spiritual, celestial light while in this world, and are attuned to receive more of the same in the next. The next greatest will come to those who have relied solely on human light, and who are therefore attuned to receive only worldly, terrestrial light after death. The least will come to those who have sought no light at all, living solely for carnal pleasures, and who will be capable of receiving but attenuated, telestial glory after death. Thus they will return to their own place, to enjoy that which they are willing to receive, because they were not willing to enjoy that which they might have received.
+
+Alex: To their own place. That is a gentler sentence than damnation.
+
+Muse: And a sterner one too, because it is self-chosen. Nobody is shut out of a glory he wanted. Everyone receives the light he learned to love. And that is why the section ends the way it does, as a challenge. We are to become worthy of attaining not only a part, but all of God's light, even all of God's fulness. Some are even now being transformed into the very image of the Lord. The early church fathers understood John, chapter ten, and Psalm eighty-two to be evidence that such persons would actually be deified.
+
+Alex: Which brings us back to episode three.
+
+Muse: It does. Section seventy-six goes on to describe men who have not only been saved, but who have been transformed by God's fulness and glory into gods. They are they who are the church of the Firstborn. They are they into whose hands the Father has given all things. They are they who are priests and kings, who have received of the fulness, and of his glory. Wherefore, as it is written, they are gods, even the sons of God. Wherefore, all things are theirs, whether life or death, or things present, or things to come.
+
+Alex: So the five threads are together now. The vocabulary, the temple and the dead, deification, salvation and reward, and the degrees of glory that give them their destination.
+
+Muse: That is the book. Salvation rescues you from the Fall. Reward measures what you did with the rescue. And the Three Degrees of Glory are the map of where the rescued end up: not one heaven for everyone, and not a heaven and a hell, but three glories, each surpassing understanding, each matched to the light its inhabitants were willing to receive, and the highest open to anyone who will take the fulness that is offered. The sun, the moon, and the stars, and the invitation to shine like the sun.
+
+## Episode 6: Union with Christ: Dying and Rising with Him
+Understanding Mormonism: The Podcast · Hosts: Muse and Alex · 16:00
+Based on Understanding Mormonism by Eugene Seaich. https://eugeneseaich.com/podcast/union-with-christ
+
+Muse: Five episodes in, we have covered the vocabulary of the book, the temple and baptism for the dead, deification, salvation and reward, and the Three Degrees of Glory. But underneath all five threads there is a question we have not yet answered directly. How does the death of one man, even a god, actually save anyone else? Today we take the mechanism itself: salvation through union with Christ, and dying and rising with him.
+
+Alex: That is the question the whole book has been circling. Salvation is a rescue, reward is measured, glory is mapped. But how does the rescue reach me?
+
+Muse: Exactly. And Seaich starts by clearing away the usual explanations. Scripture and church tradition offer a whole shelf of them. Christ is called a ransom for captive men, an advocate arguing our case before the Father, a sacrificial victim whose blood washes sin away, a propitiation satisfying God's demand for justice, a Paschal Lamb, a penal substitute punished in place of the guilty, even a commercial transaction to buy humanity back from Satan. And the Book of Mormon itself, in Alma chapter forty-two, uses the language of guilt and expiation, because the people Alma was addressing still thought in the terms of the Law of Moses.
+
+Alex: So those are wrong?
+
+Muse: Not wrong, but not the whole story. Seaich's point is that they are similitudes, pictures drawn from Jewish ritual, and if they were the whole story the crucifixion would look like little more than a repetition of the old blood sacrifices and scapegoats. The Book of Mormon says it was the other way around. The Jewish sacrifices were a similitude of his approaching act on the Cross. This thing is a similitude of the sacrifice of the Only Begotten of the Father. That is Moses chapter five. So the real explanation has to be found in what Christ himself did, not in the symbols that pointed to it.
+
+Alex: And where does he find that?
+
+Muse: In John's gospel, which the Book of Mormon calls the authentic Gospel of the Lamb. And John's Jesus does not describe himself as a sacrificial victim at all. He says, I lay down my life, that I might take it again. No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it up again. That is John chapter ten. And by doing that, he says, he would draw all men to himself. And if I be lifted up from the earth, I will draw all men unto me. The Book of Mormon says the same: my Father sent me that I might be lifted upon the cross, that I might draw all men unto me. That is Third Nephi chapter twenty-seven.
+
+Alex: So the Cross is a demonstration, not a transaction.
+
+Muse: A demonstration of the power that overcomes death, and an invitation to become one with it. I am the resurrection and the life. That is John chapter eleven. He called it the sign of Jonah: as Jonah was three days and three nights in the whale's belly, so the Son of man would be three days and three nights in the heart of the earth. And the result is union. That they all may be one, as thou, Father, art in me, and I in thee, that they also may be one in us. And the glory which thou gavest me I have given them, that they may be one, even as we are one. That is John chapter seventeen. Paul says the same thing: if men receive the power that raised Jesus from the dead, they too will be resurrected by it. That is Romans chapter eight.
+
+Alex: And Seaich has an image for that, does he not? The battery.
+
+Muse: He does, and it is the best one in the section. Becoming one with Christ is like recharging a dead battery by connecting it to a live electrical source. It is not a ceremony that restores the dead. It is a connection to real power.
+
+Alex: Then how does a person make the connection?
+
+Muse: Through the two ordinances the book has been pointing to all along: baptism and the gift of the Holy Ghost. As many of us as were baptized into Jesus Christ. That is Romans chapter six. For by one Spirit we are baptized into one body. That is First Corinthians chapter twelve. By baptism we have put on Christ. That is Galatians chapter three. And John's Jesus taught that one needs to be baptized in order to receive the Spirit. Both writers called the result being in Christ, in the Lord, in him. And Paul had a word for it: cleaving. He that cleaves to the Lord is one spirit. First Corinthians chapter six.
+
+Alex: Cleaving. That is a strange word for a spiritual state.
+
+Muse: It is a physical word, and Seaich loves that. The Greek verb is kollao, to join together, and it translates the Hebrew dabhaq, which the Old Testament uses for the physical uniting of things, as when the rain cleaves bits of earth together and leaves them to dry as stone. That is Job chapter thirty-eight. In the Psalms it becomes the cleaving of men's spirits to the Spirit of the Lord. May my soul cling fast to thee. That is Psalm sixty-three. The Jewish Kabbalists later cultivated it as devekuth, spiritual adhesion to the Divine. And Paul uses the same word for marriage: a man shall leave his father and mother, and shall cleave unto his wife, and they two shall be one flesh. This is a great mystery, but I speak concerning Christ and the church. That is Ephesians chapter five.
+
+Alex: So knowing God is not knowing about God. It is union, the way a marriage is a union.
+
+Muse: That is exactly how Seaich reads it. This is life eternal, that they might know thee the only true God, and Jesus Christ. John chapter seventeen again. And Hosea: I will betroth thee unto me in faithfulness, and thou shalt know the Lord. The result of that union is that the believer shares Christ's eternal life and the perfection he received from the Father. If the Spirit of him that raised up Jesus from the dead dwell in you, he that raised up Christ from the dead shall also quicken your mortal bodies. Romans chapter eight again. And the sharers become part of something larger. That you might be sharers of the very being of God. Second Peter chapter one. Know ye not that the Spirit of God dwelleth in you. First Corinthians chapter three. Yea, man is the tabernacle of God. That is Doctrine and Covenants section ninety-three.
+
+Alex: And none of this dissolves the person into God. The believer stays himself.
+
+Muse: Seaich is careful about that. There is no absorption of one personality into another, and no single substance, as in Trinitarianism. He compares it to electronic components linked together to create an electrical circuit. The components keep their individual identities, but they share the same power and the same activity. The many believers become, in Paul's phrase, a Perfect Man, linked in bodily fellowship and innervated by the same Spirit. And through that indwelling Spirit they are gradually made bearers of God's entire fulness. For in him dwells all the fulness of godhood, and you have been filled in union with him. Colossians chapter two. That ye might be filled with all the fulness of God. Ephesians chapter three.
+
+Alex: There is a word for this becoming one, is there not?
+
+Muse: Henosis, to become one. And Albert Schweitzer saw it clearly: all the blessings of redemption flow from the being-in-Christ, beginning with baptism, to which faith leads. Faith in the abstract has little intrinsic value. It is a principle of action that leads men to be united to a source of real power. God makes the sinner righteous by incorporating him into Christ, the way a sickly branch is grafted into a healthy vine and becomes part of it. I am the true vine. Abide in me, and I in you. John chapter fifteen. And the English word for it says it best. Atonement. At-one-ment. A thirteenth-century word, coined to describe exactly this: men joined by the cohesive power of the Spirit and made one.
+
+Alex: That is union. But the section after it says union is not the end of the story.
+
+Muse: No, and that is the second half of the episode. Salvation through union is real, but it must not remain passive. The recipient of grace is to take Christ's sacrificial example into his own life. Paul concedes that some may be saved without further reward, saved yet so as by fire, as we saw last time. But the normal pattern is different. The genuine believer must learn to sacrifice for his brethren, just as Christ sacrificed for him. Greater love hath no man than this, that a man lay down his life for his friends. John chapter fifteen. If any man will come after me, let him deny himself, and take up his cross, and follow me. Whosoever will lose his life for my sake shall find it. Matthew chapter sixteen.
+
+Alex: So imitating Christ is not just doing good deeds. It is the giving of one's life.
+
+Muse: That is the distinction. Most Christians know they should imitate Christ with daily good deeds. But Christ's example was the giving of his very life for others, to reveal a love that replenishes itself as it is given. So the believer must learn to give instead of take, to ask what he can do for his fellows, not what they can do for him. It is more blessed to give than to receive. And the foot washing: if I then, your Lord and Master, have washed your feet, ye also ought to wash one another's feet. John chapter thirteen.
+
+Alex: And the eating of his flesh and drinking of his blood, from John chapter six. That has always sounded strange.
+
+Muse: Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you. Seaich reads it as internalizing Christ's example, not consuming it. He says Jesus introduced a strange new mode of existence which can never be depleted, and which never runs down. It increases the more it is shared. The loaves and the fishes are the picture: five barley loaves and two small fishes fed the multitude, and twelve baskets of fragments remained over and above. Modern science would call it negative entropy, the reversal of the natural tendency for available energy to run down. To become fully one with Christ, you must not only receive what he offers, but give of yourself by learning to serve others.
+
+Alex: And baptism is where that agreement is made.
+
+Muse: That is the moment. Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death? Therefore we are buried with him by baptism into death, that like as Christ was raised up from the dead, even so we also should walk in newness of life. Romans chapter six. And the waters of Mormon: as ye are desirous to come into the fold of God, and are willing to bear one another's burdens, that they may be light, and are willing to mourn with those that mourn, and comfort those that stand in need of comfort, and to stand as witnesses of God at all times and in all things, even until death. That is Mosiah chapter eighteen. Paul calls this dying with Christ. I am crucified with Christ, nevertheless I live. Galatians chapter two. And the believer bears the marks: henceforth let no man trouble me, for I bear in my body the marks of the Lord Jesus. Galatians chapter six. Always bearing in the body the dying of the Lord Jesus, that the life also of Jesus might be made manifest in our body. Second Corinthians chapter four.
+
+Alex: The sacrament prayers say the same thing, do they not? Partaking.
+
+Muse: They do, and the word itself is the point. Bless and sanctify this bread to the souls of all who partake of it, that they may eat in remembrance of the body of thy Son. Doctrine and Covenants section twenty. The English word partake can mean either to consume or to take part in, one passive, one active. And the Greek word Paul uses, metecho, has the same two meanings, and he uses it in the active sense: the cup of blessing which we bless, is it not a means of sharing in the blood of Christ? The bread which we break, is it not a means of sharing in the body of Christ? For we being many are one bread, and one body, for we are all partakers of that one bread. First Corinthians chapter ten. And Jesus said his meat was to do the will of God, to give of himself, not to consume what someone else provided. My meat is to do the will of him that sent me, and to finish his work. John chapter four.
+
+Alex: So the whole doctrine comes down to participation.
+
+Muse: That is the word the scholars use, and Seaich ends the two sections with them. W. D. Davies wrote that the center of Paul's theology lay not in justification by faith as opposed to works, important as that was, but in participation in the life, death and resurrection of Jesus Christ. It was baptism which emphasized for Paul a death to the old life, and a rising to a newness of life in Christ. And Schweitzer again: the Body of Christ is the point at which the dying and rising again, which began with Christ, passes over to the elect. The Body of Christ consists of those willing to share his life of service, even to relinquishing their own lives. As Annie Besant put it, there is no substitution of him for them, but the taking of their lives into his, and the power of his life into them. And Davies again: every Christian, like his Lord, was to have his Olivet and Calvary and Easter.
+
+Alex: Olivet and Calvary and Easter. In one life.
+
+Muse: That is the thread that ties the whole book together. Salvation rescues you from the Fall. Reward measures what you did with the rescue. The degrees of glory map where the rescued end up. Deification is what the rescued are for. And union with Christ, dying and rising with him, is how any of it happens at all. Not a transaction, not a ritual, not a sentiment, but a connection to living power, and a life spent giving it away. Next time, the power that does the joining: the Spirit of God, from the Appendix.
+
+Alex: That is Understanding Mormonism, in depth, on union with Christ.
+
+Muse: Thanks for listening.
+
+## Episode 7: The Spirit of God: The Power That Fills All Things
+Understanding Mormonism: The Podcast · Hosts: Muse and Alex · 14:58
+Based on Understanding Mormonism by Eugene Seaich. https://eugeneseaich.com/podcast/spirit-of-god
+
+Muse: Six episodes in, we have covered the vocabulary of the book, the temple and baptism for the dead, deification, salvation and reward, the Three Degrees of Glory, and union with Christ. But every one of those threads runs on the same power, and the book saves it for last, in an appendix. The Spirit of God. And the appendix opens with a fight.
+
+Alex: A fight over what? The Holy Ghost is the one doctrine everyone agrees on.
+
+Muse: That is what makes it strange. The appendix says recent Latter-day Saint writers disagree about the ultimate nature of God's Spirit, and the disagreement matters, because it decides whether the whole book works. The question is simple: is the Spirit God's own Spirit, or is it a separate being, a third person, a spirit man standing next to the Father and the Son?
+
+Alex: The usual picture is three personages. Father, Son, Holy Ghost. Is that not just Mormon doctrine?
+
+Muse: That is the picture the appendix takes apart. Seaich says treating the Spirit as an ontically separate being, a third man, makes it difficult, if not impossible, to understand how God himself can dwell in others. John's gospel says the Father dwells in the Son, and Paul says God is in you all. If the thing dwelling in you is somebody else's spirit, then God himself is not dwelling in you at all. And it renders the whole mechanism of the book, sharing the divine nature by union with God's Spirit, incomprehensible.
+
+Alex: So start with the scriptures. What do they actually call the Spirit?
+
+Muse: In the New Testament it is the power of the Most High. Luke chapter one. A power that comes directly from God, and which enabled Jesus to perform his works. That is why blasphemy against Christ may be forgiven, but blasphemy against the Spirit cannot, because that would be blasphemy against God himself. When Peter bore witness to Christ's divinity, he said the Father himself had revealed it to him. Whenever Jesus spoke, it was God's Spirit speaking through him, the Father uttering his words and doing his works. Luke calls Jesus the Finger of God, which is the same expression as the Spirit of God.
+
+Alex: And God is Spirit, from John chapter four.
+
+Muse: Which Joseph Smith explained actually means God is Spirit towards man, that he has promised to deal with men through his Spirit. The Spirit begets sons of God, not sons of the Spirit. Reborn offspring, begotten in the image and likeness of their begetter.
+
+Alex: What does Paul say?
+
+Muse: Paul is the clearest. Endeavoring to keep the unity of the Spirit, for there is one body and one Spirit, one God and Father of all, who is above all and through all, and in you all. Ephesians chapter four. The Spirit begets sons of God, divine offspring who possess God's image. Through the Spirit they may even receive God's fulness, a fulness of Godhood. And since the Spirit acts through Christ, it is sometimes called the Spirit of Christ, though it always expresses the Father's will.
+
+Alex: And the Book of Mormon?
+
+Muse: The same. Mosiah chapter fifteen: the Father and the Son, they are one, the flesh being subject to the Spirit, or the Son to the Father. Spirit and Father are in parallel there, they are synonyms. The Spirit is the pneumatic presence of the Father, and it is what dwells in the Son to give him the Father's power and glory. The Doctrine and Covenants says the Holy Ghost descended upon him in the form of a dove, and he received all power, and the glory of the Father was with him, for he dwelt in him. And when the Spirit appeared to Lehi it appeared in the form of a man, for it was the spirit of a man, the Spirit of the Lord. The same Spirit of the Lord was seen by the Brother of Jared.
+
+Alex: So where does the third person come from? The Lectures on Faith?
+
+Muse: The Lectures say the opposite. The 1835 Lectures on Faith, which were part of the Doctrine and Covenants until 1921, declared that there are two personages who constitute the great, matchless, governing, and supreme power over all things. The Father and the Son. Both possessing the same mind. Which mind is the Holy Spirit. Two personages, one mind, and the mind is the Spirit.
+
+Alex: Then what about Joseph Smith's three separate personages?
+
+Muse: Seaich reads them carefully, and this is the most careful part of the appendix. Joseph Smith never delivered a sermon specifically asserting a three-man Trinity, and he never repudiated the biune Godhead of the Lectures. All his known references to three separate and distinct beings were incidental remarks made in support of a more important doctrine he was advancing, the plurality of the Gods. He appealed to the belief of most Christians to show that their own Trinity was composed of a plural number, though he insisted it consisted of separate individuals rather than a single substance. His subject was their separateness, not their three-ness. The number three appears in one short paragraph out of six pages. And then he moved on to develop the idea of many Gods.
+
+Alex: What about the statement that the Holy Ghost is in a state of probation?
+
+Muse: The strangest one, made just before his death, that the Holy Ghost is in a state of probation, and if he performs in righteousness he may pass through the same course of things the Son has. The Prophet never explained what he meant. It contradicts the Book of Mormon, which says the Spirit is the same yesterday, today and forever. Joseph Fielding Smith declared it a matter of speculation only, and it was ignored when the Doctrine and Covenants was revised in the 1850s.
+
+Alex: And the Two-Spirit theory?
+
+Muse: That is the twentieth-century version. Joseph F. Smith, in 1902, said the Holy Ghost is a personage in the Godhead, and is not that which lighteth every man that comes into the world. That is the Spirit of God, which proceeds through Christ. Talmage built it into The Articles of Faith: three glorified personages, and the Holy Ghost, being physically distinct, cannot be in more than one place at a time, so forces of life emanate from him. B. H. Roberts revised his own book in 1901 to bring it in line, apologizing that he had followed the early elders too closely. Joseph Fielding Smith wrote that we should speak of the Holy Ghost as he and this other Spirit as it. McConkie carried it on, and his son wrote in the Encyclopedia of Mormonism that the Holy Ghost is a spirit man, a spirit son of God the Father, separate and distinct from both the Father and the Son.
+
+Alex: But the early prophets said the opposite.
+
+Muse: They did, and the appendix lines them up. Brigham Young: the Holy Ghost is the Spirit of the Lord, and issues forth from himself, and may properly be called God's minister to execute his will in immensity. John Taylor: there are two living Gods and the Holy Ghost for this world, and there has always been a spirit abroad in the world which is really a portion of the Spirit of God. A portion, because a discrete individual would be indivisible. Heber C. Kimball likened the operations of the Holy Ghost to the piping of gas from a central fountain head to the extremity of the city. And George Q. Cannon, as late as 1899, insisted there are two personages in the Godhead, and warned that speculating about the Holy Ghost's personage leads men into error.
+
+Alex: The strongest passage, though, is Doctrine and Covenants 88.
+
+Muse: The appendix calls it even more important than the Lectures. The Comforter is the same that I promised unto my disciples. This Comforter is the promise of eternal life, even the glory of the celestial kingdom. He that ascended up on high, as also he descended below all things, in that he comprehended all things, that he might be in all and through all things, the light of truth. This is the light of Christ. As also he is in the sun, and the light of the sun, and the power thereof by which it was made. As also he is in the moon, and the light of the moon, and the power thereof by which it was made. As also the light of the stars, and the power thereof by which they were made. And the earth also, and the power thereof, even the earth upon which you stand. And the light which shineth, which giveth you light, is through him who enlighteneth your eyes, which is the same light that quickeneth your understandings. Which light proceedeth forth from the presence of God to fill the immensity of space, the light which is in all things, which giveth life to all things, which is the law by which all things are governed, even the power of God.
+
+Alex: So the Holy Ghost is the light of Christ. The same thing.
+
+Muse: Identical. And Moses chapter six: the Comforter, the peaceable things of immortal glory, the truth of all things, that which quickeneth all things, which maketh alive all things. Charles W. Penrose in 1881 still understood it: the Holy Ghost that proceeds from the Father, that fills all the immensity of space, that is in all things and through all things and round about all things, and is the law by which all things are governed. B. H. Roberts, in his original 1893 edition, said the same, that this light which proceeds forth from the presence of God to fill the immensity of space is identical with the Holy Ghost, and cannot be doubted.
+
+Alex: And the Psalms, whither shall I go from thy spirit?
+
+Muse: Psalm 139. If I ascend up into heaven, thou art there. If I make my bed in hell, behold, thou art there. Acts: in him we live, and move, and have our being. Section 88 again: he comprehendeth all things, and all things are before him, and all things are round about him, and he is above all things, and in all things, and is through all things, and is round about all things.
+
+Alex: So why does it matter so much? Why is this the appendix the whole book depends on?
+
+Muse: Because of the point we made in the deification episode and the union episode. Exaltation by spiritual indwelling demands that a genuine portion of the Father enter the recipient, one that contains the Father's own substance and glory, not the substance of a third person. Seaich calls it Divine Continuity: an uninterrupted sharing of God's nature, an unbroken line of Godhood from generation to generation. Even if the Holy Ghost were a spirit man, separate from the Father, he would still be dependent on the Father's Spirit for his power, so there is no advantage in positing an extra intermediary. And a third man who is spatially limited could not be the constant companion of all. The Holy Ghost shall be thy constant companion. Section 121.
+
+Alex: What about the two passages people quote for the spirit man? Section 131, and John's masculine pronouns.
+
+Muse: Section 131 says the Holy Ghost has not a body of flesh and bones, but is a personage of Spirit. But the very next verse calls it it, not a spirit man, but a spiritual substance emanating from the Father. And personage was the customary expression Christians used for members of the Godhead. John's gospel uses masculine pronouns for the Comforter, that one, him, but that is because the Spirit is to be a proxy for the departing Jesus, who promises I will come to you via the Spirit of truth. The Father's Spirit and the Spirit of Christ have united as one Spirit. So the Spirit can be called the Spirit of Christ, and Christ's Spirit can be called the Spirit of God, for their Spirits indwell one another.
+
+Alex: And the last objection, that God is a resurrected man, so his Spirit cannot fill space.
+
+Muse: The appendix answers that too. That comes from supposing God is nothing but an exalted man, or that a human spirit was the source of his Spirit. But each man who is deified receives his deity complete from the God of all other Gods, he who has always been God, and whose Spirit has always filled space. So when men's spirits reach full stature and become one with his Spirit, they too will fill space.
+
+Alex: And the final word is to go back to Scripture.
+
+Muse: Yes. Joseph Fielding Smith himself warned: it makes no difference what is written or what anyone has said, if what has been said is in conflict with what the Lord has revealed, we can set it aside. We have accepted the four standard works as the measuring yardsticks by which we measure every man's doctrine. And McConkie, in a letter to Eugene England: wise gospel students do not build their philosophies of life on quotations of individuals, even though those quotations come from presidents of the Church. Wise people anchor their doctrines on the Standard Works.
+
+Alex: So the Spirit is the power that does the joining. The whole book runs on it.
+
+Muse: That is the appendix, and that is the book. The vocabulary gives us the words. The temple shows us the pattern. Deification tells us what the rescued are for. Salvation rescues, reward measures, the degrees of glory map where the rescued end up, and union with Christ is how any of it happens. And the Spirit of God, the Father's own Spirit, the light of Christ, filling the immensity of space, is the power that joins us to him, and him to us, and keeps the line of Godhood unbroken from generation to generation.
+
+Alex: That is Understanding Mormonism, in depth, on the Spirit of God.
+
+Muse: Thanks for listening.
