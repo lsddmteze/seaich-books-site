@@ -33,7 +33,9 @@
     B0HRTC6LPK: ["understanding-mormonism", "kindle"], B0HRTGRRN3: ["understanding-mormonism", "paperback"],
     B0HSXV635F: ["understanding-mormonism", "hardcover"], B0HSKPKV6F: ["ancient-texts", "kindle"],
     B0HLGL7KX1: ["dead-sea-scrolls", "kindle"], B0HR36YBD7: ["far-off-land", "paperback"],
-    B0HR3819ZN: ["far-off-land", "kindle"], B0HSWPVW33: ["far-off-land", "hardcover"]
+    B0HR3819ZN: ["far-off-land", "kindle"], B0HSWPVW33: ["far-off-land", "hardcover"],
+    B0HTHDH6PY: ["ancient-texts-volume-1", "paperback"], B0HTCQSPF3: ["ancient-texts-volume-1", "hardcover"],
+    B0HTGKLXM2: ["ancient-texts-volume-2", "paperback"], B0HTCQSDHT: ["ancient-texts-volume-2", "hardcover"]
   };
   document.addEventListener("click", function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
