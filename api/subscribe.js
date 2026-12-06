@@ -76,6 +76,7 @@ module.exports = async (req, res) => {
   const site = origin.replace(/^www\./, "");
   const names = ["Website signup", "Site: " + site].concat(books.map((b) => BOOKS[b]));
   if (ROLES.indexOf(role) > -1) names.push("Reader: " + role);
+  if (d.form === "podcast" || /^\/podcast(\/|$)/.test(clean(d.source, 120))) names.push("Podcast listener");
   const results = await Promise.all(names.map((n) => tag(n, email).catch(() => false)));
   if (results.some((ok) => !ok)) console.error("kit tagging incomplete", names.filter((n, i) => !results[i]).join(", "));
 
