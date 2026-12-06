@@ -1,0 +1,14 @@
+name: Check structured data
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  jsonld:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/check_jsonld.py
