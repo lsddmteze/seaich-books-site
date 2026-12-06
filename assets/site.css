@@ -453,3 +453,5 @@ dialog.search::backdrop{background:rgba(5,13,36,.7)}
 .subnav .sublbl{display:none}
 .subnav .wrap{gap:1rem}
 @media (max-width:420px){.buybar{gap:.4rem;padding-left:.6rem;padding-right:.4rem}.buybar .bt{font-size:.9rem}.buybar .btn{padding:.55rem .55rem;letter-spacing:.08em}}
+/* Amazon Associates: "(paid link)" label inside every Amazon link */
+.paid{font-size:.82em;font-weight:400;letter-spacing:0;text-transform:none;opacity:.8;white-space:nowrap}
