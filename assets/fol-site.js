@@ -10,13 +10,44 @@
     var k = a.getAttribute("data-buy");
     if (k === "paperback" && CFG.amazonPaperback) a.href = CFG.amazonPaperback;
     if (k === "kindle" && CFG.amazonKindle) a.href = CFG.amazonKindle;
-    a.addEventListener("click", function () { track("buy_click", { format: k }); });
+    a.addEventListener("click", function () { track("retailer_click", { format: k, book: "far-off-land", retailer: "amazon" }); });
   });
 
   /* Analytics (optional): GA4 measurement ID in config.js */
+  /* Events go to the Google Tag Manager dataLayer (GTM-MBF4KLWK forwards them to GA4),
+     and also to gtag when a GA4 ID is set in config.js. */
+  window.dataLayer = window.dataLayer || [];
   function track(name, params) {
-    try { if (window.gtag) window.gtag("event", name, params || {}); } catch (e) {}
+    var p = params || {};
+    try {
+      var o = { event: name };
+      for (var k in p) if (Object.prototype.hasOwnProperty.call(p, k)) o[k] = p[k];
+      window.dataLayer.push(o);
+      if (CFG.ga4 && window.gtag) window.gtag("event", name, p);
+    } catch (e) {}
   }
+
+  /* Every outbound book-store click (Amazon, Gorgias Press) and podcast click is tracked,
+     with the book and format read from the link. */
+  var ASIN = {
+    B0HRTC6LPK: ["understanding-mormonism", "kindle"], B0HRTGRRN3: ["understanding-mormonism", "paperback"],
+    B0HSXV635F: ["understanding-mormonism", "hardcover"], B0HSKPKV6F: ["ancient-texts", "kindle"],
+    B0HLGL7KX1: ["dead-sea-scrolls", "kindle"], B0HR36YBD7: ["far-off-land", "paperback"],
+    B0HR3819ZN: ["far-off-land", "kindle"], B0HSWPVW33: ["far-off-land", "hardcover"]
+  };
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a || a.hasAttribute("data-buy")) return;
+    var href = a.href || "", host = "";
+    try { host = new URL(href).hostname.replace(/^www\./, ""); } catch (e) { return; }
+    if (/(^|\.)amazon\.|(^|\.)amzn\.|gorgiaspress\.com$/.test(host)) {
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/), asin = m ? m[1] : "";
+      var info = ASIN[asin] || [], fmt = info[1] || (/kindle/i.test(a.textContent) ? "kindle" : (/paperback/i.test(a.textContent) ? "paperback" : (/hardcover/i.test(a.textContent) ? "hardcover" : "")));
+      track("retailer_click", { retailer: host.split(".")[0], asin: asin, book: info[0] || a.getAttribute("data-book") || "", format: fmt, link_text: (a.textContent || "").trim().slice(0, 80), page: location.pathname });
+    } else if (/spotify\.com$|podcasts\.apple\.com$/.test(host)) {
+      track("podcast_click", { platform: host.split(".")[0] === "open" ? "spotify" : host.split(".")[0], page: location.pathname });
+    }
+  }, true);
   if (CFG.ga4) {
     var s = document.createElement("script");
     s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + CFG.ga4;
