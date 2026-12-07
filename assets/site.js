@@ -35,7 +35,7 @@
     B0HLGL7KX1: ["dead-sea-scrolls", "kindle"], B0HR36YBD7: ["far-off-land", "paperback"],
     B0HR3819ZN: ["far-off-land", "kindle"], B0HSWPVW33: ["far-off-land", "hardcover"],
     B0HTHDH6PY: ["ancient-texts-volume-1", "paperback"], B0HTCQSPF3: ["ancient-texts-volume-1", "hardcover"],
-    B0HTGKLXM2: ["ancient-texts-volume-2", "paperback"], B0HQYCLLC3: ["ancient-texts-volume-1", "kindle"], B0HL4P41S7: ["ancient-texts-volume-2", "kindle"], B0HTCQSDHT: ["ancient-texts-volume-2", "hardcover"]
+    B0HTGKLXM2: ["ancient-texts-volume-2", "paperback"], B0HQYCLLC3: ["ancient-texts-volume-1", "kindle"], B0HL4P41S7: ["ancient-texts-volume-2", "kindle"], B0HTCQSDHT: ["ancient-texts-volume-2", "hardcover"], B0HTQKG59M: ["ancient-texts-volume-4", "kindle"], B0HV5BM7MH: ["ancient-texts-volume-4", "hardcover"], B0HV55W5G6: ["ancient-texts-volume-4", "paperback"]
   };
   document.addEventListener("click", function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
