@@ -1,0 +1,4 @@
+dist/
+.wrangler/
+functions/_rules.js
+node_modules/

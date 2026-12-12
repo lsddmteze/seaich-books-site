@@ -1,2 +1,6 @@
 /scripts
 /.github
+/functions
+/dist
+/.wrangler
+/.gitignore
