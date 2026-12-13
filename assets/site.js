@@ -32,7 +32,7 @@
   var ASIN = {
     B0HRTC6LPK: ["understanding-mormonism", "kindle"], B0HRTGRRN3: ["understanding-mormonism", "paperback"],
     B0HSXV635F: ["understanding-mormonism", "hardcover"], B0HSKPKV6F: ["ancient-texts", "kindle"],
-    B0HLGL7KX1: ["dead-sea-scrolls", "kindle"], B0HR36YBD7: ["far-off-land", "paperback"],
+    B0HLGL7KX1: ["dead-sea-scrolls", "kindle"], B0HT94T51H: ["dead-sea-scrolls", "paperback"], B0HR36YBD7: ["far-off-land", "paperback"],
     B0HR3819ZN: ["far-off-land", "kindle"], B0HSWPVW33: ["far-off-land", "hardcover"],
     B0HTHDH6PY: ["ancient-texts-volume-1", "paperback"], B0HTCQSPF3: ["ancient-texts-volume-1", "hardcover"],
     B0HTGKLXM2: ["ancient-texts-volume-2", "paperback"], B0HQYCLLC3: ["ancient-texts-volume-1", "kindle"], B0HL4P41S7: ["ancient-texts-volume-2", "kindle"], B0HTCQSDHT: ["ancient-texts-volume-2", "hardcover"], B0HV6XZFC5: ["ancient-texts-volume-3", "hardcover"], B0HV7F8Q8V: ["ancient-texts-volume-3", "paperback"], B0HTQKG59M: ["ancient-texts-volume-4", "kindle"], B0HV5BM7MH: ["ancient-texts-volume-4", "hardcover"], B0HV55W5G6: ["ancient-texts-volume-4", "paperback"]
