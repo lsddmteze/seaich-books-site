@@ -5,6 +5,9 @@
      "Website signup", the site it came from ("Site: eugeneseaich.com" or "Site: thefaroffland.com"),
      each book the reader ticked ("Book: Understanding Mormonism", ...) and their reader type ("Reader: ...").
    Contact, press and course forms are refused here: messages are never turned into subscriptions.
+   Attribution (first touch, latest touch, signup page, consent time) is saved in Kit custom fields,
+   which this function creates on first use. First-touch fields are written only for new subscribers,
+   so a returning reader keeps the source that first brought them; latest-touch fields are refreshed.
    GET /api/subscribe?check=1 answers {"ok":true} when the Kit key works, without returning any account data. */
 const API = "https://api.kit.com/v4";
 const HOSTS = ["eugeneseaich.com", "www.eugeneseaich.com", "thefaroffland.com", "www.thefaroffland.com"];
@@ -33,6 +36,36 @@ async function kit(path, method, body) {
 
 const clean = (v, n) => String(v == null ? "" : v).replace(/[\u0000-\u001f<>]/g, " ").trim().slice(0, n);
 const hostOf = (u) => { try { return new URL(u).hostname.toLowerCase(); } catch (e) { return ""; } };
+
+/* Kit custom fields for attribution: label -> value taken from the form payload */
+const FIRST = { "First source": "first_source", "First medium": "first_medium", "First campaign": "first_campaign",
+  "First landing page": "first_landing", "First referrer": "first_referrer", "First visit date": "first_date" };
+const LATEST = { "Latest source": "last_source", "Latest medium": "last_medium", "Latest campaign": "last_campaign",
+  "Latest content": "last_content", "Signup page": "source", "Pages viewed at signup": "pages_viewed" };
+const LABELS = Object.keys(FIRST).concat(Object.keys(LATEST), ["Signup date", "Consent"]);
+let fieldsReady = null;
+function ensureFields() {
+  if (!fieldsReady) fieldsReady = (async () => {
+    const have = new Set();
+    let after = "";
+    for (let i = 0; i < 5; i++) {
+      const r = await kit("/custom_fields?per_page=100" + (after ? "&after=" + encodeURIComponent(after) : ""), "GET");
+      if (!r.ok) throw new Error("custom_fields " + r.status);
+      (r.json.custom_fields || []).forEach((f) => have.add(f.label));
+      const pg = r.json.pagination || {};
+      if (!pg.has_next_page) break; after = pg.end_cursor;
+    }
+    const missing = LABELS.filter((l) => !have.has(l));
+    await Promise.all(missing.map((l) => kit("/custom_fields", "POST", { label: l })));
+    return true;
+  })().catch((e) => { fieldsReady = null; throw e; });
+  return fieldsReady;
+}
+function pick(map, d) {
+  const out = {};
+  for (const label in map) { const v = clean(d[map[label]], 255); if (v) out[label] = v; }
+  return out;
+}
 
 async function tag(name, email) {
   const t = await kit("/tags", "POST", { name });
@@ -71,6 +104,16 @@ module.exports = async (req, res) => {
     return res.status(s.status === 422 ? 400 : 502).json({ ok: false, error: s.status === 422 ? "invalid_email" : "upstream" });
   }
 
+  /* Attribution fields: never block the signup on them */
+  const isNew = s.status === 201;
+  const now = new Date().toISOString();
+  const fields = Object.assign(isNew ? pick(FIRST, d) : {}, pick(LATEST, d),
+    { "Signup date": now.slice(0, 10), "Consent": now + " via " + (clean(d.form, 20) || "form") + " on " + (origin.replace(/^www\./, "") + clean(d.source, 120)) });
+  const fieldWrite = ensureFields()
+    .then(() => kit("/subscribers", "POST", Object.assign({ email_address: email, fields }, first ? { first_name: first } : {})))
+    .then((r) => { if (!r.ok) console.error("kit fields write failed", r.status); })
+    .catch((e) => console.error("kit fields unavailable", e && e.message));
+
   const books = [].concat(d.books || []).map((b) => clean(b, 40)).filter((b) => BOOKS[b]);
   const role = clean(d.role || d.interest, 40);
   const site = origin.replace(/^www\./, "");
@@ -78,7 +121,7 @@ module.exports = async (req, res) => {
   if (ROLES.indexOf(role) > -1) names.push("Reader: " + role);
   if (d.form === "podcast" || /^\/podcast(\/|$)/.test(clean(d.source, 120))) names.push("Podcast listener");
   if (d.form === "cfm" || /^\/come-follow-me/.test(clean(d.source, 120))) names.push("Interest: Come Follow Me 2027");
-  const results = await Promise.all(names.map((n) => tag(n, email).catch(() => false)));
+  const [results] = await Promise.all([Promise.all(names.map((n) => tag(n, email).catch(() => false))), fieldWrite]);
   if (results.some((ok) => !ok)) console.error("kit tagging incomplete", names.filter((n, i) => !results[i]).join(", "));
 
   return res.status(200).json({ ok: true });
