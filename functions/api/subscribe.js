@@ -2,6 +2,8 @@
    Same behavior as api/subscribe.js (the Vercel Function). Needs one environment variable in Cloudflare
    (Workers & Pages > seaich-books > Settings > Variables and Secrets), saved as a secret, never in this file:
      KIT_API_KEY   a Kit v4 API key (Kit > Settings > Developer).
+   Attribution (first touch, latest touch, signup page, consent time) is saved in Kit custom fields,
+   which this function creates on first use, the same as api/subscribe.js.
    GET /api/subscribe?check=1 answers {"ok":true} when the Kit key works, without returning any account data. */
 const API = "https://api.kit.com/v4";
 const HOSTS = ["eugeneseaich.com", "www.eugeneseaich.com", "thefaroffland.com", "www.thefaroffland.com"];
@@ -36,6 +38,36 @@ function kitClient(key) {
   };
 }
 
+/* Kit custom fields for attribution: label -> value taken from the form payload */
+const FIRST = { "First source": "first_source", "First medium": "first_medium", "First campaign": "first_campaign",
+  "First landing page": "first_landing", "First referrer": "first_referrer", "First visit date": "first_date" };
+const LATEST = { "Latest source": "last_source", "Latest medium": "last_medium", "Latest campaign": "last_campaign",
+  "Latest content": "last_content", "Signup page": "source", "Pages viewed at signup": "pages_viewed" };
+const LABELS = Object.keys(FIRST).concat(Object.keys(LATEST), ["Signup date", "Consent"]);
+let fieldsReady = null;
+function ensureFields(kit) {
+  if (!fieldsReady) fieldsReady = (async () => {
+    const have = new Set();
+    let after = "";
+    for (let i = 0; i < 5; i++) {
+      const r = await kit("/custom_fields?per_page=100" + (after ? "&after=" + encodeURIComponent(after) : ""), "GET");
+      if (!r.ok) throw new Error("custom_fields " + r.status);
+      ((r.json && r.json.custom_fields) || []).forEach((f) => have.add(f.label));
+      const pg = (r.json && r.json.pagination) || {};
+      if (!pg.has_next_page) break; after = pg.end_cursor;
+    }
+    const missing = LABELS.filter((l) => !have.has(l));
+    await Promise.all(missing.map((l) => kit("/custom_fields", "POST", { label: l })));
+    return true;
+  })().catch((e) => { fieldsReady = null; throw e; });
+  return fieldsReady;
+}
+function pick(map, d) {
+  const out = {};
+  for (const label in map) { const v = clean(d[map[label]], 255); if (v) out[label] = v; }
+  return out;
+}
+
 export async function onRequest({ request, env }) {
   const key = env.KIT_API_KEY;
   const kit = kitClient(key);
@@ -66,6 +98,16 @@ export async function onRequest({ request, env }) {
     return json(s.status === 422 ? 400 : 502, { ok: false, error: s.status === 422 ? "invalid_email" : "upstream" });
   }
 
+  /* Attribution fields: never block the signup on them */
+  const isNew = s.status === 201;
+  const now = new Date().toISOString();
+  const fields = Object.assign(isNew ? pick(FIRST, d) : {}, pick(LATEST, d),
+    { "Signup date": now.slice(0, 10), "Consent": now + " via " + (clean(d.form, 20) || "form") + " on " + (origin.replace(/^www\./, "") + clean(d.source, 120)) });
+  const fieldWrite = ensureFields(kit)
+    .then(() => kit("/subscribers", "POST", Object.assign({ email_address: email, fields }, first ? { first_name: first } : {})))
+    .then((r) => { if (!r.ok) console.error("kit fields write failed", r.status); })
+    .catch((e) => console.error("kit fields unavailable", e && e.message));
+
   const tag = async (name) => {
     const t = await kit("/tags", "POST", { name });
     const id = t.json && t.json.tag && t.json.tag.id;
@@ -80,7 +122,7 @@ export async function onRequest({ request, env }) {
   if (ROLES.indexOf(role) > -1) names.push("Reader: " + role);
   if (d.form === "podcast" || /^\/podcast(\/|$)/.test(clean(d.source, 120))) names.push("Podcast listener");
   if (d.form === "cfm" || /^\/come-follow-me/.test(clean(d.source, 120))) names.push("Interest: Come Follow Me 2027");
-  const results = await Promise.all(names.map((n) => tag(n).catch(() => false)));
+  const [results] = await Promise.all([Promise.all(names.map((n) => tag(n).catch(() => false))), fieldWrite]);
   if (results.some((ok) => !ok)) console.error("kit tagging incomplete", names.filter((n, i) => !results[i]).join(", "));
 
   return json(200, { ok: true });
