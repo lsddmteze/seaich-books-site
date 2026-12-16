@@ -1,0 +1,11 @@
+# Cloudflare Pages project for eugeneseaich.com and thefaroffland.com (see scripts/CLOUDFLARE.md).
+# Build command: python3 scripts/cf_build.py   ·   Build output directory: dist
+name = "seaich-books"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+# Contact form delivery: the seaich-mailer Worker (workers/mailer) sends the email
+# through Cloudflare Email Service. No API key needed.
+[[services]]
+binding = "MAILER"
+service = "seaich-mailer"

@@ -1,0 +1,11 @@
+# Deploy once:  npx wrangler deploy   (from this folder)
+# Then set CONTACT_TO on this Worker (Settings > Variables and Secrets), and in the seaich-books
+# Pages project add a service binding named MAILER that points to this Worker.
+name = "seaich-mailer"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+[[send_email]]
+name = "EMAIL"

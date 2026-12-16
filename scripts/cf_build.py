@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 SKIP_TOP = {".git", ".github", "api", "scripts", "functions", "dist", "node_modules",
             "vercel.json", ".vercelignore", ".gitignore", "README.md", "CLAUDE.md", ".claude",
-            "wrangler.toml", ".wrangler"}
+            "wrangler.toml", ".wrangler", "workers", ".dev.vars"}
 
 
 def copy_site():
