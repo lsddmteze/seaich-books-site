@@ -52,3 +52,17 @@ Console TXT records, the Bing CNAME on thefaroffland.com, and `shop.thefarofflan
 2. Downgrade the Vercel team from Pro to Hobby, which ends the $20/month charge.
 3. Do not close the Vercel account: the three domains are registered there and renew there. Each can
    move to Cloudflare Registrar (at-cost renewals) once it is more than 60 days past purchase.
+
+## Automatic setup and deploys (GitHub Actions)
+`.github/workflows/cloudflare.yml` does all of the above except the domain switch, once two repository
+secrets exist (Settings > Secrets and variables > Actions):
+
+- `CLOUDFLARE_API_TOKEN`: a Cloudflare API token (My Profile > API Tokens > Create Custom Token) with
+  Account: Cloudflare Pages Edit, Workers Scripts Edit, Email Routing Addresses Edit, Email Sending Edit;
+  Zone: Zone Read, DNS Edit, Zone Settings Edit, Email Routing Rules Edit (All zones).
+- `CONTACT_TO`: the inbox for contact-form messages.
+- `KIT_API_KEY` (optional): copied to the Pages project for newsletter signups.
+
+Then Actions > "Deploy to Cloudflare" > Run workflow. It sets up email (`scripts/cf_email_setup.py`),
+deploys the mail Worker, builds the site and deploys it to the `seaich-books` Pages project, and prints
+the preview address. After that it redeploys on every push to `main`. Custom domains stay manual.

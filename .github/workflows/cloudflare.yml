@@ -1,0 +1,112 @@
+name: Deploy to Cloudflare
+
+# Builds the site and deploys it to Cloudflare Pages (project "seaich-books"), plus the
+# seaich-mailer Worker that sends contact-form email. Runs on every push to main or
+# cloudflare-pages, and by hand from the Actions tab ("Run workflow").
+#
+# Repository secrets (Settings > Secrets and variables > Actions):
+#   CLOUDFLARE_API_TOKEN  required. A Cloudflare API token with: Account > Cloudflare Pages: Edit,
+#                         Workers Scripts: Edit, Email Routing Addresses: Edit, Email Sending: Edit;
+#                         Zone > Zone: Read, DNS: Edit, Zone Settings: Edit, Email Routing Rules: Edit.
+#   CONTACT_TO            the inbox that receives contact-form messages.
+#   KIT_API_KEY           optional here; when set, it is copied to the Pages project for newsletter signups.
+# Without CLOUDFLARE_API_TOKEN the workflow does nothing and passes.
+# It never touches the custom domains: they are switched separately, by hand, when ready.
+
+on:
+  push:
+    branches: [main, cloudflare-pages]
+  workflow_dispatch:
+    inputs:
+      email_setup:
+        description: "Also run the email setup (routing, contact@ address, sending)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: cloudflare-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CLOUDFLARE_ACCOUNT_ID: c205eb673335b4e576946d497e6340ca
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CONTACT_TO: ${{ secrets.CONTACT_TO }}
+  KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+  WRANGLER: npx --yes wrangler@4
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for the Cloudflare token
+        id: token
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::notice::CLOUDFLARE_API_TOKEN is not set yet, so nothing was deployed. See .github/workflows/cloudflare.yml."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.token.outputs.ok == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.token.outputs.ok == 'true'
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        if: steps.token.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Email setup
+        if: steps.token.outputs.ok == 'true' && (github.event_name == 'workflow_dispatch' && inputs.email_setup || github.event_name == 'push' && github.ref == 'refs/heads/cloudflare-pages')
+        run: python3 scripts/cf_email_setup.py
+
+      - name: Deploy the mail Worker
+        if: steps.token.outputs.ok == 'true'
+        working-directory: workers/mailer
+        run: |
+          $WRANGLER deploy
+          if [ -n "$CONTACT_TO" ]; then printf '%s' "$CONTACT_TO" | $WRANGLER secret put CONTACT_TO; fi
+
+      - name: Build the site
+        if: steps.token.outputs.ok == 'true'
+        run: python3 scripts/cf_build.py
+
+      - name: Create the Pages project if needed
+        if: steps.token.outputs.ok == 'true'
+        run: |
+          if ! $WRANGLER pages project list 2>/dev/null | grep -q "seaich-books"; then
+            $WRANGLER pages project create seaich-books --production-branch main
+          fi
+
+      - name: Copy the Kit key to Pages
+        if: steps.token.outputs.ok == 'true' && env.KIT_API_KEY != ''
+        run: |
+          printf '%s' "$KIT_API_KEY" | $WRANGLER pages secret put KIT_API_KEY --project-name seaich-books
+          printf '%s' "$KIT_API_KEY" | $WRANGLER pages secret put KIT_API_KEY --project-name seaich-books --env preview || true
+
+      - name: Deploy the site
+        id: deploy
+        if: steps.token.outputs.ok == 'true'
+        run: |
+          $WRANGLER pages deploy dist --project-name seaich-books --branch "${GITHUB_REF_NAME}" --commit-dirty=true | tee deploy.log
+          url=$(grep -Eo 'https://[a-z0-9.-]+\.pages\.dev' deploy.log | tail -1)
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+
+      - name: Smoke test
+        if: steps.token.outputs.ok == 'true' && steps.deploy.outputs.url != ''
+        run: |
+          u="${{ steps.deploy.outputs.url }}"
+          sleep 10
+          echo "Preview: $u"
+          curl -fsS -o /dev/null -w 'home %{http_code}\n' -H 'Host: eugeneseaich.com' "$u/" || true
+          curl -sS -w '  contact %{http_code}\n' "$u/api/contact"
+          curl -sS -w '  subscribe %{http_code}\n' "$u/api/subscribe?check=1"
+          echo "### Cloudflare preview: $u" >> "$GITHUB_STEP_SUMMARY"
