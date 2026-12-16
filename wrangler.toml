@@ -6,6 +6,9 @@ compatibility_date = "2026-12-01"
 
 # Contact form delivery: the seaich-mailer Worker (workers/mailer) sends the email
 # through Cloudflare Email Service. No API key needed.
-[[services]]
-binding = "MAILER"
-service = "seaich-mailer"
+# The binding stays off until the seaich-mailer Worker exists in the account: a binding to a
+# missing Worker makes every Pages deploy fail. Once the Worker is deployed (see
+# .github/workflows/cloudflare.yml), put these three lines back:
+# [[services]]
+# binding = "MAILER"
+# service = "seaich-mailer"
