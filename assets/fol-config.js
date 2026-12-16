@@ -3,12 +3,13 @@
      (until then, buttons go to an Amazon search for the title).
    newsletterEndpoint: a form endpoint that accepts JSON POSTs, e.g. Formspree
      ("https://formspree.io/f/xxxxabcd"), MailerLite/ConvertKit form URLs, or a Vercel function.
-   contactEndpoint: optional separate endpoint for the press/contact form.
+   contactEndpoint: "/api/contact" delivers contact, press and course forms by email through the site's own
+     Vercel Function (needs RESEND_API_KEY and CONTACT_TO in Vercel; see api/contact.js).
    ga4: Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX" (leave empty for no analytics). */
 window.SITE_CONFIG = {
   amazonPaperback: "",
   amazonKindle: "",
   newsletterEndpoint: "/api/subscribe",
-  contactEndpoint: "",
+  contactEndpoint: "/api/contact",
   ga4: ""
 };
