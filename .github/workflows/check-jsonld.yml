@@ -2,7 +2,7 @@ name: Check structured data
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, cloudflare-pages]
 jobs:
   jsonld:
     runs-on: ubuntu-latest

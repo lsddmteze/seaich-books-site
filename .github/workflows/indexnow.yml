@@ -1,10 +1,10 @@
 name: IndexNow ping
 
-# After a change to the site reaches main, wait for Vercel to deploy it,
+# After a change reaches the live branch (cloudflare-pages), wait for Cloudflare Pages to deploy it,
 # then tell IndexNow search engines (Bing and others) which pages changed.
 on:
   push:
-    branches: [main]
+    branches: [cloudflare-pages]
     paths: ["**.html", "sitemap*.xml"]
   workflow_dispatch:
     inputs:
@@ -23,8 +23,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
-      - name: Wait for the Vercel production deploy
-        run: sleep 120
+      - name: Wait for the Cloudflare Pages deploy
+        run: sleep 150
       - name: Ping IndexNow
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.all }}" = "true" ]; then

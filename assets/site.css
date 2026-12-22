@@ -456,3 +456,16 @@ dialog.search::backdrop{background:rgba(5,13,36,.7)}
 /* Amazon Associates: "(paid link)" label inside every Amazon link */
 .paid{font-size:.82em;font-weight:400;letter-spacing:0;text-transform:none;opacity:.8;white-space:nowrap}
 .disclose{font-size:.78rem;color:var(--muted);margin:.2rem 0 .5rem}
+
+/* nav-fit: keep the full menu on one line at laptop widths (it overflowed from 1181 to 1400px) */
+@media (min-width:1181px) and (max-width:1420px){
+  .site-head .wrap{gap:1rem}
+  .nav{gap:.8rem}
+  .nav a{font-size:.68rem;letter-spacing:.08em}
+  .nav .btn{padding:.55rem .75rem}
+  .nav .search-btn span{display:none}
+}
+/* book covers fill their panel */
+.bookcard .art picture{display:contents}
+.bookcard .art img{height:auto}
+@media (max-width:900px){.bookcard .art{aspect-ratio:auto;padding:1.4rem 0}.bookcard .art img{width:46%;max-width:210px}}

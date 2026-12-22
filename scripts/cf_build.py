@@ -37,6 +37,7 @@ def strip_affiliate_tags():
             new = text.replace("?tag=seaichlegacy-20", "").replace("&tag=seaichlegacy-20", "")
             new = re.sub(r'\s*<span class="paid">\(paid link\)</span>', "", new)
             new = new.replace(' rel="noopener sponsored"', ' rel="noopener"')
+            new = new.replace(' · Paid link</small>', '</small>')
             new = re.sub(r'<p class="(?:disclose|legal)">As an Amazon Associate I earn from qualifying purchases\.</p>', "", new)
             if new != text:
                 with open(path, "w", encoding="utf-8") as f:
