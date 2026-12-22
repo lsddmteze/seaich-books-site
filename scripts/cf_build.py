@@ -12,7 +12,7 @@ change there reaches both hosts. This script:
 Cloudflare Pages settings: build command `python3 scripts/cf_build.py`,
 build output directory `dist`.
 """
-import json, os, re, shutil, sys
+import hashlib, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
@@ -56,6 +56,46 @@ def copy_site():
             shutil.copytree(src, dst)
         else:
             shutil.copy2(src, dst)
+
+
+def version_assets():
+    """Add ?v=<content hash> to every CSS/JS link. Cloudflare keeps /assets/* at its edge for hours,
+    so without this a deploy shows new pages with the old stylesheet."""
+    hashes = {}
+
+    # site.js loads the search index itself, so stamp that address first (it changes site.js's own hash).
+    js, idx = os.path.join(DIST, "assets", "site.js"), os.path.join(DIST, "assets", "search-index.js")
+    if os.path.isfile(js) and os.path.isfile(idx):
+        with open(idx, "rb") as f:
+            v = hashlib.sha256(f.read()).hexdigest()[:10]
+        with open(js, encoding="utf-8") as f:
+            text = f.read()
+        with open(js, "w", encoding="utf-8") as f:
+            f.write(text.replace('"assets/search-index.js"', '"assets/search-index.js?v=%s"' % v))
+
+    def stamp(m):
+        name = m.group(3)
+        if name not in hashes:
+            path = os.path.join(DIST, "assets", name)
+            if os.path.isfile(path):
+                with open(path, "rb") as f:
+                    hashes[name] = hashlib.sha256(f.read()).hexdigest()[:10]
+            else:
+                hashes[name] = None
+        return m.group(0) if not hashes[name] else '%s"%sassets/%s?v=%s"' % (m.group(1), m.group(2), name, hashes[name])
+
+    for dirpath, _dirs, files in os.walk(DIST):
+        for fname in files:
+            if not fname.lower().endswith(".html"):
+                continue
+            path = os.path.join(dirpath, fname)
+            with open(path, encoding="utf-8") as f:
+                text = f.read()
+            new = re.sub(r'((?:href|src)=)"(/|(?:\.\./)*)assets/([\w.-]+\.(?:css|js))"', stamp, text)
+            if new != text:
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(new)
+    print("versioned assets:", ", ".join(sorted(k for k, v in hashes.items() if v)))
 
 
 def to_cf_pattern(source):
@@ -111,6 +151,7 @@ def main():
         cfg = json.load(f)
     copy_site()
     strip_affiliate_tags()
+    version_assets()
     write_headers(cfg)
     write_routes()
     write_rules(cfg)
