@@ -38,6 +38,7 @@
   document.addEventListener("click", function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
     if (!a || a.hasAttribute("data-buy")) return;
+    if (a.hasAttribute("data-review")) { track("review_click", { book: a.getAttribute("data-review"), page: location.pathname }); return; }
     var href = a.href || "", host = "";
     try { host = new URL(href).hostname.replace(/^www\./, ""); } catch (e) { return; }
     if (/(^|\.)amazon\.|(^|\.)amzn\.|gorgiaspress\.com$/.test(host)) {

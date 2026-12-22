@@ -40,6 +40,7 @@
   document.addEventListener("click", function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
     if (!a || a.hasAttribute("data-buy")) return;
+    if (a.hasAttribute("data-review")) { track("review_click", { book: a.getAttribute("data-review"), page: location.pathname }); return; }
     var href = a.href || "", host = "";
     try { host = new URL(href).hostname.replace(/^www\./, ""); } catch (e) { return; }
     if (/(^|\.)amazon\.|(^|\.)amzn\.|gorgiaspress\.com$/.test(host)) {
@@ -388,6 +389,12 @@
   document.addEventListener("keydown", function (e) {
     var t = e.target && e.target.tagName;
     if (e.key === "/" && t !== "INPUT" && t !== "TEXTAREA" && t !== "SELECT") { e.preventDefault(); openSearch(); }
+  });
+
+  /* Dated notices: <section hidden data-until="ISO" [data-from="ISO"]> shows only inside its window */
+  $$("[data-until]").forEach(function (el) {
+    var now = Date.now(), from = el.getAttribute("data-from");
+    if (now < Date.parse(el.getAttribute("data-until")) && (!from || now >= Date.parse(from))) el.hidden = false;
   });
 
   /* Reading progress + back to top */
