@@ -68,7 +68,7 @@ p{margin:0 0 1em}
 .nav .btn:hover{color:var(--cream)}
 .nav a{white-space:nowrap}
 .menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--navy);border-radius:var(--r);padding:.45rem .7rem;font-family:var(--label);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);cursor:pointer}
-@media (max-width:1360px){
+@media (max-width:1480px){
   .menu-btn{display:block}
   .nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--cream);flex-direction:column;align-items:flex-start;padding:1rem clamp(16px,4vw,40px) 1.4rem;border-bottom:1px solid var(--rule);gap:.6rem}
   .nav.open{display:flex}
@@ -458,7 +458,7 @@ dialog.search::backdrop{background:rgba(5,13,36,.7)}
 .disclose{font-size:.78rem;color:var(--muted);margin:.2rem 0 .5rem}
 
 /* nav-fit: keep the full menu on one line at laptop widths (it overflowed from 1181 to 1400px) */
-@media (min-width:1361px) and (max-width:1640px){
+@media (min-width:1481px) and (max-width:1760px){
   .site-head .wrap{gap:1rem}
   .nav{gap:.8rem}
   .nav a{font-size:.68rem;letter-spacing:.08em}
@@ -478,5 +478,5 @@ dialog.search::backdrop{background:rgba(5,13,36,.7)}
 .nav-more summary:hover,.nav-more[open] summary{border-bottom-color:var(--gold)}
 .nav-more .nav-menu{position:absolute;top:calc(100% + .4rem);left:-1rem;z-index:60;display:flex;flex-direction:column;gap:.5rem;min-width:16rem;padding:.9rem 1rem;background:var(--cream);border:1px solid var(--rule);border-radius:var(--r);box-shadow:0 10px 28px rgba(11,31,74,.14)}
 .nav-more .nav-menu a{white-space:nowrap}
-@media (min-width:1361px) and (max-width:1640px){.nav-more summary{font-size:.68rem;letter-spacing:.08em}}
-@media (max-width:1360px){.nav-more .nav-menu{position:static;min-width:0;padding:.4rem 0 .2rem 1rem;border:0;box-shadow:none;background:none;gap:.6rem}}
+@media (min-width:1481px) and (max-width:1760px){.nav-more summary{font-size:.68rem;letter-spacing:.08em}.nav{gap:.65rem}.nav .nav-yr{display:none}}
+@media (max-width:1480px){.nav-more .nav-menu{position:static;min-width:0;padding:.4rem 0 .2rem 1rem;border:0;box-shadow:none;background:none;gap:.6rem}}
