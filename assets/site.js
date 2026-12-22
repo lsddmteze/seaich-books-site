@@ -67,6 +67,14 @@
     mb.setAttribute("aria-expanded", open ? "true" : "false");
   });
 
+  /* Free study menu: close when clicking elsewhere or pressing Escape */
+  document.addEventListener("click", function (e) {
+    $$(".nav-more[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") $$(".nav-more[open]").forEach(function (d) { d.removeAttribute("open"); });
+  });
+
   /* Share */
   function pageUrl() { var c = $('link[rel="canonical"]'); return c ? c.href : location.href; }
   $$(".share").forEach(function (box) {
