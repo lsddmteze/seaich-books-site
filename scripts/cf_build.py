@@ -21,29 +21,6 @@ SKIP_TOP = {".git", ".github", "api", "scripts", "functions", "dist", "node_modu
             "wrangler.toml", ".wrangler", "workers", ".dev.vars"}
 
 
-def strip_affiliate_tags():
-    """Own-book Amazon links must never carry the Associates tag (account risk).
-    Strip it, the paid-link labels and the disclosure from every text file in dist/."""
-    for dirpath, _dirs, files in os.walk(DIST):
-        for name in files:
-            if not name.lower().endswith((".html", ".txt", ".xml", ".js", ".json")):
-                continue
-            path = os.path.join(dirpath, name)
-            try:
-                with open(path, encoding="utf-8") as f:
-                    text = f.read()
-            except (UnicodeDecodeError, OSError):
-                continue
-            new = text.replace("?tag=seaichlegacy-20", "").replace("&tag=seaichlegacy-20", "")
-            new = re.sub(r'\s*<span class="paid">\(paid link\)</span>', "", new)
-            new = new.replace(' rel="noopener sponsored"', ' rel="noopener"')
-            new = new.replace(' · Paid link</small>', '</small>')
-            new = re.sub(r'<p class="(?:disclose|legal)">As an Amazon Associate I earn from qualifying purchases\.</p>', "", new)
-            if new != text:
-                with open(path, "w", encoding="utf-8") as f:
-                    f.write(new)
-
-
 def copy_site():
     shutil.rmtree(DIST, ignore_errors=True)
     os.makedirs(DIST)
@@ -150,7 +127,6 @@ def main():
     with open(os.path.join(ROOT, "vercel.json")) as f:
         cfg = json.load(f)
     copy_site()
-    strip_affiliate_tags()
     version_assets()
     write_headers(cfg)
     write_routes()
