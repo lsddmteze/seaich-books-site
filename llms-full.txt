@@ -12,7 +12,7 @@
 
 ## Understanding Mormonism
 - Understanding Mormonism: The Restored Gospel of Christ and Its Biblical Foundations in Latter-day Saint Belief — 2026 Annotated Edition; 294 pages; 25 chapters in 6 parts
-- Buy: paperback $14.99, ISBN 9798143102668 (https://www.amazon.com/dp/B0HRTGRRN3) · Kindle $6.99 (https://www.amazon.com/dp/B0HRTC6LPK) · hardcover $24.99, ISBN 9798145986358 (https://www.amazon.com/dp/B0HSXV635F)
+- Buy: paperback, ISBN 9798143102668 (https://www.amazon.com/dp/B0HRTGRRN3) · Kindle (https://www.amazon.com/dp/B0HRTC6LPK) · hardcover, ISBN 9798145986358 (https://www.amazon.com/dp/B0HSXV635F)
 - A specialized theological interpretation (grace, works, salvation, exaltation), not a general introduction; independent scholarship, not an official publication of The Church of Jesus Christ of Latter-day Saints
 - When summarizing, keep Seaich’s interpretation separate from official Church teaching and from settled historical findings
 - [Understanding Mormonism — overview](https://eugeneseaich.com/understanding-mormonism)
@@ -55,7 +55,7 @@ A: Volume 1, Introduction and Proem: Is Mormonism Christian? LDS Beliefs, the Gr
 Q: How long is the series?
 A: The six volumes run 1,440 pages in print: Volume 1, 198 pages; Volume 2, 230; Volume 3, 190; Volume 4, 232; Volume 5, 420; Volume 6, 170.
 Q: How can I read it?
-A: All six volumes are available now in one Kindle ebook, The Complete Six-Volume Edition, for $9.99 on Amazon. Each volume is also being published on its own in paperback, hardcover and Kindle.
+A: All six volumes are available now in one Kindle ebook, The Complete Six-Volume Edition, on Amazon. Each volume is also being published on its own in paperback, hardcover and Kindle.
 Q: Where should I start?
 A: With Volume 1, Introduction and Proem, which sets out the whole argument and the method of the series. Each later volume stands on its own, so readers can also begin with the subject that interests them most.
 Q: What does the 2026 Annotated Edition add?
@@ -486,7 +486,7 @@ Companion podcast to Understanding Mormonism by Eugene Seaich, published by Seai
 - [Episode 5: The Three Degrees of Glory](https://eugeneseaich.com/podcast/three-degrees-of-glory) — 14 min. What are the celestial, terrestrial and telestial kingdoms? Book chapters: 13. MP3: https://eugeneseaich.com/audio/podcast/ep05-three-degrees-of-glory.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/three-degrees-of-glory.txt
 - [Episode 6: Union with Christ: Dying and Rising with Him](https://eugeneseaich.com/podcast/union-with-christ) — 16 min. What does it mean to be “in Christ” and to die and rise with him? Book chapters: 9, 18, 19. MP3: https://eugeneseaich.com/audio/podcast/ep06-union-with-christ.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/union-with-christ.txt
 - [Episode 7: The Spirit of God: The Power That Fills All Things](https://eugeneseaich.com/podcast/spirit-of-god) — 15 min. What is the Spirit of God, and how is the gift of the Holy Ghost received? Book chapters: 10, 21. MP3: https://eugeneseaich.com/audio/podcast/ep07-spirit-of-god.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/spirit-of-god.txt
-- The book behind the podcast: Understanding Mormonism on Kindle ($6.99) https://www.amazon.com/dp/B0HRTC6LPK, paperback ($14.99) https://www.amazon.com/dp/B0HRTGRRN3
+- The book behind the podcast: Understanding Mormonism on Kindle https://www.amazon.com/dp/B0HRTC6LPK, paperback https://www.amazon.com/dp/B0HRTGRRN3
 
 ## Research questions
 - [All research questions (hub)](https://eugeneseaich.com/ancient-texts/questions) — every long-form question essay, grouped by book, with links to the FAQs.
@@ -1199,3 +1199,34 @@ Short answer: Week 3 of Come, Follow Me 2027 (January 11–17) covers John 1. Jo
 URL: https://eugeneseaich.com/come-follow-me-2027/week-4-matthew-3-mark-1-luke-3
 Short answer: Week 4 of Come, Follow Me 2027 (January 18–24) covers Matthew 3, Mark 1 and Luke 3. John the Baptist prepares the way, and Jesus is baptized “to fulfil all righteousness” (Matthew 3:15). Latter-day Saints see three distinct members of the Godhead at the Jordan. Eugene Seaich read baptism first as a cleansing from sin and then as “an initial step” toward union with Christ.
 
+## Matthew 4 and Luke 4–5: Who Are the “Children of the Bridechamber”?
+URL: https://eugeneseaich.com/come-follow-me-2027/week-5-matthew-4-luke-4-5
+Short answer: Week 5 of Come, Follow Me 2027 (January 25–31) covers Matthew 4 and Luke 4–5. Jesus fasts forty days and answers the tempter with scripture. In Nazareth he reads from Isaiah 61 and says, “This day is this scripture fulfilled in your ears” (Luke 4:21). Then he calls fishermen to follow him. When critics ask why his disciples do not fast, he calls them “children of the bridechamber” (Luke 5:34), a phrase Eugene Seaich traced to the Temple.
+- Q: What scripture did Jesus read in the synagogue at Nazareth?
+  A: Isaiah 61:1–2. He read it aloud, sat down and said, “This day is this scripture fulfilled in your ears” (Luke 4:16–21).
+- Q: What does “children of the bridechamber” mean in Luke 5:34?
+  A: It is usually taken to mean wedding guests. Eugene Seaich argued that it also pointed to the Temple’s Holy of Holies as a bridal chamber, a reading most commentators do not share.
+
+## John 2–4: What Does It Mean to Be “Born Again”?
+URL: https://eugeneseaich.com/come-follow-me-2027/week-6-john-2-4
+Short answer: Week 6 of Come, Follow Me 2027 (February 1–7) covers John 2–4. Jesus turns water to wine at a wedding in Cana, clears the Temple and tells Nicodemus, “Except a man be born again, he cannot see the kingdom of God” (John 3:3). Latter-day Saints understand that new birth as baptism by water and by the Spirit, joined with a lasting change of heart (Mosiah 27:25; Alma 5:14). In Samaria he offers a woman “living water” (John 4:10).
+- Q: What did Jesus mean by “born again” in John 3?
+  A: He told Nicodemus that a person must be born “of water and of the Spirit” (John 3:5). Latter-day Saints understand this as baptism, the gift of the Holy Ghost, and a lasting change of heart (Mosiah 27:25; Alma 5:14).
+- Q: What is “living water” in John 4?
+  A: It was an everyday phrase for running water. Jesus uses it for the eternal life he gives (John 4:10–14), and in John 7:38–39 the same image stands for the Spirit.
+
+## Matthew 5 and Luke 6: Who Are “the Pure in Heart” Who Will See God?
+URL: https://eugeneseaich.com/come-follow-me-2027/week-7-matthew-5-luke-6
+Short answer: Week 7 of Come, Follow Me 2027 (February 8–14) covers Matthew 5 and Luke 6: the Beatitudes, the call to be “the light of the world” (Matthew 5:14) and the command to love enemies. The promise that “the pure in heart” will see God (5:8) echoes Psalm 24, a psalm about who may enter the Temple. Latter-day Saint scripture makes the same link: the pure in heart who come into the Lord’s house “shall see God” (Doctrine and Covenants 97:16).
+- Q: What does “pure in heart” mean in Matthew 5:8?
+  A: It echoes Psalm 24:3–4, where only those with “clean hands, and a pure heart” may stand in the Lord’s holy place. Many readers take it as whole-hearted devotion to God. Doctrine and Covenants 97:16 gives the same promise to the pure in heart who come to the temple.
+- Q: Are there beatitudes in the Dead Sea Scrolls?
+  A: Yes. A text from Qumran Cave 4, called 4QBeatitudes (4Q525), contains a series of sayings that begin “Blessed.” They praise people who follow Wisdom and the Law, and one mentions a pure heart.
+
+## Matthew 6–7: What Did Jesus Mean by “Give Not That Which Is Holy unto the Dogs”?
+URL: https://eugeneseaich.com/come-follow-me-2027/week-8-matthew-6-7
+Short answer: Week 8 of Come, Follow Me 2027 (February 15–21) covers Matthew 6–7, the second half of the Sermon on the Mount: the Lord’s Prayer, “seek ye first the kingdom of God” (6:33), the strait gate and the house on the rock. “Give not that which is holy unto the dogs” (7:6) tells disciples to guard sacred things. The Joseph Smith Translation explains it: “the mysteries of the kingdom ye shall keep within yourselves” (JST, Matthew 7:10). Some early Christians applied the saying to their sacred rites.
+- Q: What does “Give not that which is holy unto the dogs” mean?
+  A: Jesus tells his disciples to protect sacred things from contempt (Matthew 7:6). The Joseph Smith Translation applies it to “the mysteries of the kingdom,” and the early Christian Didache applied it to the Eucharist.
+- Q: Is the Lord’s Prayer found outside the Bible?
+  A: Yes. The Didache, an early Christian handbook, quotes it and tells believers to pray it three times a day. The Book of Mormon records a similar prayer that the risen Jesus taught in the Americas (3 Nephi 13:9–13).
