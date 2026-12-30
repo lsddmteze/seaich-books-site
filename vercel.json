@@ -202,6 +202,28 @@
    "permanent": true
   },
   {
+   "source": "/companion",
+   "has": [
+    {
+     "type": "host",
+     "value": "thefaroffland.com"
+    }
+   ],
+   "destination": "/far-off-land/companion",
+   "permanent": false
+  },
+  {
+   "source": "/readers",
+   "has": [
+    {
+     "type": "host",
+     "value": "thefaroffland.com"
+    }
+   ],
+   "destination": "/far-off-land/readers",
+   "permanent": false
+  },
+  {
    "source": "/the-far-off-land",
    "destination": "https://thefaroffland.com/far-off-land",
    "permanent": true

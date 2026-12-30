@@ -205,7 +205,7 @@
         msg.innerHTML = "";
         msg.appendChild(document.createTextNode(prefix));
         if (sample) {
-          var a = document.createElement("a"); a.href = sample; a.textContent = "Download the free sample (PDF)";
+          var a = document.createElement("a"); a.href = sample; a.textContent = f.getAttribute("data-sample-label") || "Download the free sample (PDF)";
           msg.appendChild(document.createTextNode(" ")); msg.appendChild(a);
         }
       }
@@ -219,7 +219,7 @@
         .then(function (r) {
           if (!r.ok) throw new Error("HTTP " + r.status);
           f.reset();
-          revealSample(kind === "contact" ? "Thank you. Your message was received." : "You’re on the list. Here is your free sample:");
+          revealSample(kind === "contact" ? "Thank you. Your message was received." : (f.getAttribute("data-done") || (f.getAttribute("data-sample-label") ? "You’re on the list. Here it is:" : "You’re on the list. Here is your free sample:")));
           track(kind === "contact" ? "contact_submit" : "sign_up", { method: "email" });
         })
         .catch(function () { if (msg) msg.textContent = "That didn’t go through. Please check your connection and try again."; });
