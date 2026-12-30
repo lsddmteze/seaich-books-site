@@ -283,7 +283,7 @@
         msg.innerHTML = "";
         msg.appendChild(document.createTextNode(prefix));
         if (sample) {
-          var a = document.createElement("a"); a.href = sample; a.textContent = "Download the free sample (PDF)";
+          var a = document.createElement("a"); a.href = sample; a.textContent = f.getAttribute("data-sample-label") || "Download the free sample (PDF)";
           msg.appendChild(document.createTextNode(" ")); msg.appendChild(a);
         }
       }
@@ -297,17 +297,47 @@
         .then(function (r) {
           if (!r.ok) throw new Error("HTTP " + r.status);
           f.reset();
-          revealSample(isMsg ? "Thank you. Your message was received." : (sample ? "You’re on the list. Here is your free sample:" : "You’re on the list."));
+          revealSample(isMsg ? "Thank you. Your message was received." : (sample ? (f.getAttribute("data-sample-intro") || "You’re on the list. Here is your free sample:") : "You’re on the list."));
           track(kind === "course" ? "course_inquiry" : (kind === "contact" ? "contact_submit" : "sign_up"), { method: "email", first_source: ATTR.first_source || "" });
           track("generate_lead", { lead_source: kind, page: location.pathname, first_source: ATTR.first_source || "" });
         })
         .catch(function () {
-          if (!isMsg && sample) { revealSample("We couldn’t add you to the list just now, but your free sample is ready:"); track("signup_error", { form: kind }); return; }
+          if (!isMsg && sample) { revealSample("We couldn’t add you to the list just now, but your download is ready:"); track("signup_error", { form: kind }); return; }
           if (msg) msg.textContent = "That didn’t go through. Please check your connection and try again.";
         });
     });
   });
 
+
+  /* Come, Follow Me hub: this week's reading and a filter by quarter. Without JavaScript the whole year shows. */
+  (function () {
+    var tbl = $("[data-cfm-table]"); if (!tbl) return;
+    var rows = $$("tbody tr", tbl), chips = $$("[data-q]"), now = new Date();
+    var wk = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2026, 11, 28)) / 6048e5) + 1;
+    wk = Math.max(1, Math.min(52, wk));
+    var row = document.getElementById("week-" + wk), box = $("[data-this-week]");
+    if (row && box) {
+      row.classList.add("is-now");
+      var c = row.cells, link = $("a.btn", row);
+      $("[data-tw-label]", box).textContent = "This week · Week " + wk + " · " + $("small", c[0]).textContent;
+      $("[data-tw-read]", box).textContent = $("b", c[1]).textContent;
+      $("[data-tw-title]", box).textContent = $("em", c[1]).textContent;
+      var a = $("[data-tw-link]", box);
+      a.href = link ? link.getAttribute("href") : "#week-" + wk;
+      a.textContent = link ? "Open this week’s study helps" : "See this week’s connection";
+    }
+    function show(q) {
+      rows.forEach(function (r, i) { r.hidden = q !== 0 && Math.floor(i / 13) + 1 !== q; });
+      chips.forEach(function (b) { b.setAttribute("aria-pressed", +b.getAttribute("data-q") === q ? "true" : "false"); });
+    }
+    function reveal() {
+      var m = /^#week-(\d+)$/.exec(location.hash), r = m && document.getElementById("week-" + m[1]);
+      if (r && r.hidden) { show(Math.floor((m[1] - 1) / 13) + 1); r.scrollIntoView(); }
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { show(+b.getAttribute("data-q")); track("cfm_quarter", { q: b.getAttribute("data-q") }); }); });
+    show(window.innerWidth <= 860 ? Math.floor((wk - 1) / 13) + 1 : 0);
+    reveal(); window.addEventListener("hashchange", reveal);
+  })();
 
   /* Tracked links (sample download etc.) */
   $$("[data-track]").forEach(function (a) {

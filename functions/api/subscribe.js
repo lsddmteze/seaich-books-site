@@ -122,9 +122,10 @@ export async function onRequest({ request, env }) {
   if (ROLES.indexOf(role) > -1) names.push("Reader: " + role);
   if (d.form === "podcast" || /^\/podcast(\/|$)/.test(clean(d.source, 120))) names.push("Podcast listener");
   if (d.form === "questions") names.push("Interest: Research questions");
+  if (d.form === "chapter1") names.push("Interest: Chapter 1 reader");
   if (d.form === "companion") names.push("Interest: Reader companion");
   if (d.form === "readers") names.push("Interest: Early readers");
-  if (d.form === "cfm" || /^\/come-follow-me/.test(clean(d.source, 120))) names.push("Interest: Come Follow Me 2027");
+  if (d.form === "cfm" || d.form === "chapter1" || /^\/come-follow-me/.test(clean(d.source, 120))) names.push("Interest: Come Follow Me 2027");
   const [results] = await Promise.all([Promise.all(names.map((n) => tag(n).catch(() => false))), fieldWrite]);
   if (results.some((ok) => !ok)) console.error("kit tagging incomplete", names.filter((n, i) => !results[i]).join(", "));
 

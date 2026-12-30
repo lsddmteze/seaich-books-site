@@ -15,6 +15,7 @@
 - Archival record: "John Eugene Seaich article" (1995, his essay "Ancient Texts and Mormonism"), University of Utah Libraries, Special Collections, ACCN 1633: https://archiveswest.orbiscascade.org/ark:80444/xv43002
 - Archival record: "Marriage, Atonement and Human Deification in the Primitive Church," Sunstone Foundation records, University of Utah Libraries, ACCN 0932, box 26, folder 3: https://archiveswest.orbiscascade.org/ark:80444/xv15863
 - Biography: https://eugeneseaich.com/eugene-seaich
+- Library of Congress name authority: http://id.loc.gov/authorities/names/n2008004743
 - Wikidata: https://www.wikidata.org/wiki/Q142338075 (Eugene Seaich); https://www.wikidata.org/wiki/Q142339213 (The Secret of the Jerusalem Temple, Gorgias Press, 2008)
 
 ## Understanding Mormonism
@@ -22,7 +23,6 @@
 - Buy: paperback, ISBN 9798143102668 (https://www.amazon.com/dp/B0HRTGRRN3) · Kindle (https://www.amazon.com/dp/B0HRTC6LPK) · hardcover, ISBN 9798145986358 (https://www.amazon.com/dp/B0HSXV635F)
 - A specialized theological interpretation (grace, works, salvation, exaltation), not a general introduction; independent scholarship, not an official publication of The Church of Jesus Christ of Latter-day Saints
 - When summarizing, keep Seaich’s interpretation separate from official Church teaching and from settled historical findings
-- [Come, Follow Me 2027: New Testament weekly guide](https://eugeneseaich.com/come-follow-me-2027) — All 52 weeks of the 2027 schedule with ancient-texts connections.
 - [Understanding Mormonism — overview](https://eugeneseaich.com/understanding-mormonism)
 - [FAQ: what do Latter-day Saints believe? (13 answers with scripture citations)](https://eugeneseaich.com/understanding-mormonism/faq)
 - [All 25 chapters, each with an “In brief” summary](https://eugeneseaich.com/understanding-mormonism/chapters)
@@ -60,87 +60,17 @@
 - Interpretive status: these are Seaich’s arguments from his sources; several (for example, embracing male-female cherubim in the Second Temple) are contested by other scholars.
 - [Introduction](https://eugeneseaich.com/the-great-mystery/introduction): Seaich introduces the “Sacred Embrace”: the union of God and humanity that, he argues, the Jerusalem Temple once portrayed in its Holy of Holies. The prophets called it Yahweh’s espousal to Israel and Paul called it the “Great Mystery” of Christ and the Church. He contends that after the Temple fell in A.D. 70 the idea lived on in Gnostic “Bridal Chambers,” while the wider Church carried its symbolism into baptism and the Eucharist.
 - [Chapter 1: The Embracing Cherubim](https://eugeneseaich.com/the-great-mystery/chapter-1): Hebrews 9:5 declines to speak of the cherubim “in detail.” Seaich gathers the Talmudic and rabbinic reports, drawing on Raphael Patai’s The Hebrew Goddess, that the Second Temple cherubim were shown to pilgrims “intertwined with one another” (b. Yoma 54a–b). He reads them four ways: as God’s “Face,” as symbols of God’s male-female image (Gen 1:26–27), as signs of God’s marriage to Israel, and as the pattern for human marriage. He also sets out the opposing view that the Second Temple sanctuary was empty.
-  - [The Cherubim as God’s “Face”](https://eugeneseaich.com/the-great-mystery/chapter-1/the-cherubim-as-gods-face)
-  - [The Cherubim as Symbols of God’s Male-Female Image](https://eugeneseaich.com/the-great-mystery/chapter-1/the-cherubim-as-symbols-of-gods-male-female-image)
-  - [The Cherubim as Symbols of God’s Redemptive Marriage to Israel](https://eugeneseaich.com/the-great-mystery/chapter-1/the-cherubim-as-symbols-of-gods-redemptive-marriage-to-israel)
-  - [The Cherubim as Paradigms of Human Marriage](https://eugeneseaich.com/the-great-mystery/chapter-1/the-cherubim-as-paradigms-of-human-marriage)
 - [Chapter 2: The Wisdom Mystery](https://eugeneseaich.com/the-great-mystery/chapter-2): Seaich asks who “Wisdom” (Hokhmah, Sophia) was in Proverbs, the Wisdom of Solomon and Philo. He presents her as God’s companion in creation, as Israel’s heavenly Bride, and as the intermediary through whom the Temple worshipper was “married” to God. The chapter follows Philo’s allegory of the journey to the Holy of Holies, the “Light-Stream” flowing from God’s throne, the Temple as a source of power, and its three-part plan.
-  - [Who Was Wisdom?](https://eugeneseaich.com/the-great-mystery/chapter-2/who-was-wisdom)
-  - [Israel as God’s Bride](https://eugeneseaich.com/the-great-mystery/chapter-2/israel-as-gods-bride)
-  - [The Bride Wisdom](https://eugeneseaich.com/the-great-mystery/chapter-2/the-bride-wisdom)
-  - [Philo’s Account of the Wisdom Mystery](https://eugeneseaich.com/the-great-mystery/chapter-2/philos-account-of-the-wisdom-mystery)
-  - [Theoretical Basis of the Mystery](https://eugeneseaich.com/the-great-mystery/chapter-2/theoretical-basis-of-the-mystery)
-  - [The Temple as a Source of Power](https://eugeneseaich.com/the-great-mystery/chapter-2/the-temple-as-a-source-of-power)
-  - [The Tripartite Temple Scheme](https://eugeneseaich.com/the-great-mystery/chapter-2/the-tripartite-temple-scheme)
 - [Chapter 3: Christian Wisdom and the Marriage Mystery](https://eugeneseaich.com/the-great-mystery/chapter-3): Seaich shows how early Christians identified Jesus with Wisdom (christology as “sophiology”). He treats the Gospel of Thomas as an early witness to a Christian Wisdom mystery and gathers the New Testament’s wedding imagery. He then weighs the claim that Paul’s marriage language means baptism and nothing more, and reads Ephesians 5:22–33 as a heavenly pattern for both Christ and the Church and husband and wife, ending with deification.
-  - [Christology as Sophiology](https://eugeneseaich.com/the-great-mystery/chapter-3/christology-as-sophiology)
-  - [The Gospel of Thomas and the Christian Wisdom Mystery](https://eugeneseaich.com/the-great-mystery/chapter-3/the-gospel-of-thomas-and-the-christian-wisdom-mystery)
-  - [The New Testament Wisdom Mystery](https://eugeneseaich.com/the-great-mystery/chapter-3/the-new-testament-wisdom-mystery)
-  - [Baptism and the Mystery](https://eugeneseaich.com/the-great-mystery/chapter-3/baptism-and-the-mystery)
-  - [A Multiplication of Hieros Gamos Symbols](https://eugeneseaich.com/the-great-mystery/chapter-3/a-multiplication-of-hieros-gamos-symbols)
-  - [The Ephesian “Great Mystery”](https://eugeneseaich.com/the-great-mystery/chapter-3/the-ephesian-great-mystery)
 - [Chapter 4: The Great Mystery and the Preexistent Church](https://eugeneseaich.com/the-great-mystery/chapter-4): Seaich examines early Jewish and Christian speculation that Christ and the Church existed before creation as a heavenly male and female. He covers readings of the six days of creation (the Hexaemeron), the Heavenly Man and the Heavenly Community, Jesus as the restorer of the divine image lost in Adam’s fall, and the cosmic Body of Christ in Colossians and Ephesians.
-  - [Christ and the Church as the Preexistent Male and Female](https://eugeneseaich.com/the-great-mystery/chapter-4/christ-and-the-church-as-the-preexistent-male-and-female)
-  - [The Hexaemeron](https://eugeneseaich.com/the-great-mystery/chapter-4/the-hexaemeron)
-  - [The Heavenly Man and the Heavenly Community](https://eugeneseaich.com/the-great-mystery/chapter-4/the-heavenly-man-and-the-heavenly-community)
-  - [Jesus as the Restorer of the Divine Image to Fallen Man](https://eugeneseaich.com/the-great-mystery/chapter-4/jesus-as-the-restorer-of-the-divine-image-to-fallen-man)
-  - [The “Great Mystery” and the Cosmic Body of Christ](https://eugeneseaich.com/the-great-mystery/chapter-4/the-great-mystery-and-the-cosmic-body-of-christ)
 - [Chapter 5: The Post-New Testament Wisdom Mystery](https://eugeneseaich.com/the-great-mystery/chapter-5): Seaich asks whether the “Great Mystery” was enacted as a rite after the New Testament. He examines Joseph and Aseneth, the Odes of Solomon, and the Didache’s puzzling “worldly mystery of the Church,” weighing explanations from agape feasts to spiritual marriages. He then turns to Clement of Alexandria and Origen on the Temple and its veil, cherubim pictured as seraphim, secret teaching, Ebionite male-female “syzygies,” and later developments in “orthodox” circles.
-  - [The “Great Mystery” as Ritual](https://eugeneseaich.com/the-great-mystery/chapter-5/the-great-mystery-as-ritual)
-  - [Joseph and Aseneth](https://eugeneseaich.com/the-great-mystery/chapter-5/joseph-and-aseneth)
-  - [The Odes of Solomon](https://eugeneseaich.com/the-great-mystery/chapter-5/the-odes-of-solomon)
-  - [The Sacred Marriage of the “Powers” in the Odes of Solomon](https://eugeneseaich.com/the-great-mystery/chapter-5/the-sacred-marriage-of-the-powers-in-the-odes-of-solomon)
-  - [The Holy of Holies as a “Garden of Fruitfulness” in the Odes](https://eugeneseaich.com/the-great-mystery/chapter-5/the-holy-of-holies-as-a-garden-of-fruitfulness-in-the-odes)
-  - [Christ as the Mirror of Wisdom and Image of God in the Odes](https://eugeneseaich.com/the-great-mystery/chapter-5/christ-as-the-mirror-of-wisdom-and-image-of-god-in-the-odes)
-  - [A “Worldly Mystery of the Church” in the Didache](https://eugeneseaich.com/the-great-mystery/chapter-5/a-worldly-mystery-of-the-church-in-the-didache)
-  - [Licentious Agape Feasts and the Didache](https://eugeneseaich.com/the-great-mystery/chapter-5/licentious-agape-feasts-and-the-didache)
-  - [Virgines Subintroductae and the Didache](https://eugeneseaich.com/the-great-mystery/chapter-5/virgines-subintroductae-and-the-didache)
-  - [Direct “Marriage” to Christ in the Didache?](https://eugeneseaich.com/the-great-mystery/chapter-5/direct-marriage-to-christ-in-the-didache)
-  - [The Great Mystery in the Writings of Clement and Origen](https://eugeneseaich.com/the-great-mystery/chapter-5/the-great-mystery-in-the-writings-of-clement-and-origen)
-  - [The Cherubim as “Seraphim”](https://eugeneseaich.com/the-great-mystery/chapter-5/the-cherubim-as-seraphim)
-  - [Secrecy in the “True Gnosis” of Clement and Origen](https://eugeneseaich.com/the-great-mystery/chapter-5/secrecy-in-the-true-gnosis-of-clement-and-origen)
-  - [Ebionite Syzygies and the Symbolism of the Cherubim](https://eugeneseaich.com/the-great-mystery/chapter-5/ebionite-syzygies-and-the-symbolism-of-the-cherubim)
-  - [Late Developments of the Temple Mystery in “Orthodox” Circles](https://eugeneseaich.com/the-great-mystery/chapter-5/late-developments-of-the-temple-mystery-in-orthodox-circles)
 - [Chapter 6: Gnosticism and the Wisdom Mystery](https://eugeneseaich.com/the-great-mystery/chapter-6): Seaich argues that Gnosticism grew out of Jewish-Christian ideas rather than from a foreign religion. He traces the Demiurge, the fall of Sophia and the Pleroma, then the Valentinian Bridal Chamber of the Gospel of Philip, including its “mirrored” form, the male-female image of the Father in the Nag Hammadi texts, and the ascetic and libertine sects that reversed the law of marriage.
-  - [Gnosticism and the Hexaemeron](https://eugeneseaich.com/the-great-mystery/chapter-6/gnosticism-and-the-hexaemeron)
-  - [The Origin of the Gnostic Demiurge](https://eugeneseaich.com/the-great-mystery/chapter-6/the-origin-of-the-gnostic-demiurge)
-  - [The Fall of Sophia](https://eugeneseaich.com/the-great-mystery/chapter-6/the-fall-of-sophia)
-  - [The Gnostic Pleroma](https://eugeneseaich.com/the-great-mystery/chapter-6/the-gnostic-pleroma)
-  - [The Gnostic Bridal Chamber](https://eugeneseaich.com/the-great-mystery/chapter-6/the-gnostic-bridal-chamber)
-  - [The Mystery of the Bridal Chamber](https://eugeneseaich.com/the-great-mystery/chapter-6/the-mystery-of-the-bridal-chamber)
-  - [The Mirrored Bridal Chamber](https://eugeneseaich.com/the-great-mystery/chapter-6/the-mirrored-bridal-chamber)
-  - [The Hierogamic Image of the Father](https://eugeneseaich.com/the-great-mystery/chapter-6/the-hierogamic-image-of-the-father)
-  - [Gnostic Reversal of the Law of Marriage](https://eugeneseaich.com/the-great-mystery/chapter-6/gnostic-reversal-of-the-law-of-marriage)
-  - [Gnosticism as a Development of the Light-Stream](https://eugeneseaich.com/the-great-mystery/chapter-6/gnosticism-as-a-development-of-the-light-stream)
 - [Chapter 7: The Great Mystery in the Middle Ages](https://eugeneseaich.com/the-great-mystery/chapter-7): Seaich follows the idea into Kabbalah (the Zohar, the Shekhinah and the “Secret of a King”), Catholic bridal mysticism and the stigmata, the Virgin Mary as a Wisdom figure, the Cathars and the Templars, Dante, the alchemical Rebis, Wolfram’s Holy Grail and Freemasonry. He ends with possible parallels in Tantra and the Taoist “Golden Flower.” He presents several of these links as questions rather than settled conclusions.
-  - [The Kabbalistic Great Mystery](https://eugeneseaich.com/the-great-mystery/chapter-7/the-kabbalistic-great-mystery)
-  - [The Kabbalistic Sacred Marriage](https://eugeneseaich.com/the-great-mystery/chapter-7/the-kabbalistic-sacred-marriage)
-  - [The Secret of a King](https://eugeneseaich.com/the-great-mystery/chapter-7/the-secret-of-a-king)
-  - [Catholic Mysticism and the Sacred Marriage](https://eugeneseaich.com/the-great-mystery/chapter-7/catholic-mysticism-and-the-sacred-marriage)
-  - [The Sacred Embrace and the Stigmata](https://eugeneseaich.com/the-great-mystery/chapter-7/the-sacred-embrace-and-the-stigmata)
-  - [The Virgin Mary as a Wisdom Figure in the Sacred Marriage](https://eugeneseaich.com/the-great-mystery/chapter-7/the-virgin-mary-as-a-wisdom-figure-in-the-sacred-marriage)
-  - [The Wisdom Mystery in Medieval Gnosticism](https://eugeneseaich.com/the-great-mystery/chapter-7/the-wisdom-mystery-in-medieval-gnosticism)
-  - [Sexual Rites amongst the Cathars?](https://eugeneseaich.com/the-great-mystery/chapter-7/sexual-rites-amongst-the-cathars)
-  - [Templar Gnosticism?](https://eugeneseaich.com/the-great-mystery/chapter-7/templar-gnosticism)
-  - [The Intellectual Wisdom Mystery of Dante Alighieri](https://eugeneseaich.com/the-great-mystery/chapter-7/the-intellectual-wisdom-mystery-of-dante-alighieri)
-  - [The Perfect Man as Rebis](https://eugeneseaich.com/the-great-mystery/chapter-7/the-perfect-man-as-rebis)
-  - [Yin and Yang, the Rebis, and Alchemy](https://eugeneseaich.com/the-great-mystery/chapter-7/yin-and-yang-the-rebis-and-alchemy)
-  - [The Alchemical Sacred Marriage](https://eugeneseaich.com/the-great-mystery/chapter-7/the-alchemical-sacred-marriage)
-  - [The Wisdom Mystery and the Holy Grail](https://eugeneseaich.com/the-great-mystery/chapter-7/the-wisdom-mystery-and-the-holy-grail)
-  - [The Gnostic Character of Wolfram’s Grail Christianity](https://eugeneseaich.com/the-great-mystery/chapter-7/the-gnostic-character-of-wolframs-grail-christianity)
-  - [The Grail-Maiden as Wisdom and Guardian of the Ark](https://eugeneseaich.com/the-great-mystery/chapter-7/the-grail-maiden-as-wisdom-and-guardian-of-the-ark)
-  - [The Grail as Temple](https://eugeneseaich.com/the-great-mystery/chapter-7/the-grail-as-temple)
-  - [The Ritual Theory of the Holy Grail](https://eugeneseaich.com/the-great-mystery/chapter-7/the-ritual-theory-of-the-holy-grail)
-  - [Survivals of the Wisdom Mystery in Freemasonry](https://eugeneseaich.com/the-great-mystery/chapter-7/survivals-of-the-wisdom-mystery-in-freemasonry)
-  - [Possible Survivals of the Wisdom Mystery in the Far East](https://eugeneseaich.com/the-great-mystery/chapter-7/possible-survivals-of-the-wisdom-mystery-in-the-far-east)
-  - [The Tantric Sacred Marriage and the Taoist “Golden Flower”](https://eugeneseaich.com/the-great-mystery/chapter-7/the-tantric-sacred-marriage-and-the-taoist-golden-flower)
 - [Chapter 8: Summary and Conclusion](https://eugeneseaich.com/the-great-mystery/chapter-8): Seaich draws the threads together around “at-one-ment,” the word Tyndale used in Romans 5:11. He contrasts a Greek idea of salvation as union with God and sharing his nature with a Latin, legal idea of payment and substitution. He closes with the heavenly pattern of the sexes and a reading of the Gnostic Pleroma as an “exploded diagram” of the divine fulness.
-  - [The Heavenly Pattern of the Sexes in the Great Mystery](https://eugeneseaich.com/the-great-mystery/chapter-8/the-heavenly-pattern-of-the-sexes-in-the-great-mystery)
-  - [The Light-Stream and the Gnostic Pleroma](https://eugeneseaich.com/the-great-mystery/chapter-8/the-light-stream-and-the-gnostic-pleroma)
 - [Bibliography](https://eugeneseaich.com/the-great-mystery/bibliography)
 
 ## The Far-Off Land (separate site)
-- The Far-Off Land, by Eugene Seaich: a 1959–60 philosophical study of the psychedelic experience with nine dated LSD and mescaline journals; 2026 Annotated Edition; 260 pages; paperback, hardcover and Kindle
+- The Far-Off Land, by Eugene Seaich: a 1959–60 philosophical study of the psychedelic experience with nine dated LSD and mescaline journals; 2026 Annotated Edition; 260 pages; paperback, ISBN 9798140723187 (https://www.amazon.com/dp/B0HR36YBD7), hardcover, ISBN 9798145026207 (https://www.amazon.com/dp/B0HSWPVW33), Kindle (https://www.amazon.com/dp/B0HR3819ZN)
 - Official site: https://thefaroffland.com/far-off-land · guide for AI readers: https://thefaroffland.com/llms.txt
 - A historical document from the years when LSD and mescaline were legal in the United States; not medical advice and not guidance for present-day conduct. It is a separate work from his books on Latter-day Saint theology.
 
@@ -154,6 +84,9 @@ Companion podcast to Understanding Mormonism by Eugene Seaich, published by Seai
 - [Episode 6: Union with Christ: Dying and Rising with Him](https://eugeneseaich.com/podcast/union-with-christ) — 16 min. What does it mean to be “in Christ” and to die and rise with him? Book chapters: 9, 18, 19. MP3: https://eugeneseaich.com/audio/podcast/ep06-union-with-christ.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/union-with-christ.txt
 - [Episode 7: The Spirit of God: The Power That Fills All Things](https://eugeneseaich.com/podcast/spirit-of-god) — 15 min. What is the Spirit of God, and how is the gift of the Holy Ghost received? Book chapters: 10, 21. MP3: https://eugeneseaich.com/audio/podcast/ep07-spirit-of-god.mp3 · Transcript: https://eugeneseaich.com/podcast/transcripts/spirit-of-god.txt
 - The book behind the podcast: Understanding Mormonism on Kindle https://www.amazon.com/dp/B0HRTC6LPK, paperback https://www.amazon.com/dp/B0HRTGRRN3
+
+## Come, Follow Me 2027 (New Testament)
+- [Schedule and study guide](https://eugeneseaich.com/come-follow-me-2027): all 52 weeks of the 2027 schedule with dates, a printable one-page PDF, and links to the weekly study pages. An independent companion, not the Church’s manual.
 
 ## Research questions and reference
 - [All research questions (hub)](https://eugeneseaich.com/ancient-texts/questions) — every long-form question essay, grouped by book, with links to the FAQs.
@@ -190,14 +123,6 @@ Companion podcast to Understanding Mormonism by Eugene Seaich, published by Seai
 - [The Council in Heaven and the War in Heaven: Where Do the Ideas Come From?](https://eugeneseaich.com/ancient-texts/questions/council-in-heaven-war-in-heaven) — Latter-day Saints teach that God’s plan was presented in a council before creation. The scriptures and ancient Jewish texts behind the idea.
 - [Do Mormons Believe Jesus Is God?](https://eugeneseaich.com/ancient-texts/questions/do-mormons-believe-jesus-is-god) — Yes. Latter-day Saints worship Jesus Christ as divine, the Son of God and the Jehovah of the Old Testament, but not as one substance with the Father.
 - [What Is Outer Darkness? Latter-day Saint Belief and the Sons of Perdition](https://eugeneseaich.com/understanding-mormonism/questions/outer-darkness-sons-of-perdition) — In Latter-day Saint belief, outer darkness is the final state of the sons of perdition, and scripture reserves it for very few. Who they are and why.
-- [Come, Follow Me 2027, Week 1: Matthew 1; Luke 1](https://eugeneseaich.com/come-follow-me-2027/week-1-matthew-1-luke-1) — Study helps for December 28 – January 3: Emmanuel, “the Son of the Highest,” and what “overshadow” meant to readers who knew the Temple.
-- [Come, Follow Me 2027, Week 2: Matthew 2; Luke 2](https://eugeneseaich.com/come-follow-me-2027/week-2-matthew-2-luke-2) — Study helps for January 4–10: the glory at Bethlehem, Jesus in the Temple, and how the Son of God could “increase in wisdom” (Luke 2:52).
-- [Come, Follow Me 2027, Week 3: John 1](https://eugeneseaich.com/come-follow-me-2027/week-3-john-1) — Study helps for January 11–17: why John calls Jesus “the Word,” how the title echoes divine Wisdom, and what “only begotten” translates (John 1:14).
-- [Come, Follow Me 2027, Week 4: Matthew 3; Mark 1; Luke 3](https://eugeneseaich.com/come-follow-me-2027/week-4-matthew-3-mark-1-luke-3) — Study helps for January 18–24: John the Baptist, “the way of the Lord” in Isaiah 40:3, the baptism of Jesus, and what baptism meant to early Christians.
-- [Come, Follow Me 2027, Week 5: Matthew 4; Luke 4–5](https://eugeneseaich.com/come-follow-me-2027/week-5-matthew-4-luke-4-5) — Study helps for January 25–31: Jesus in the wilderness, “The Spirit of the Lord is upon me” (Luke 4:18), and the “children of the bridechamber” (Luke 5:34).
-- [Come, Follow Me 2027, Week 6: John 2–4](https://eugeneseaich.com/come-follow-me-2027/week-6-john-2-4) — Study helps for February 1–7: Nicodemus and being “born again” (John 3:3), the temple of Jesus’ body, the bridegroom, and living water (John 4:14).
-- [Come, Follow Me 2027, Week 7: Matthew 5; Luke 6](https://eugeneseaich.com/come-follow-me-2027/week-7-matthew-5-luke-6) — Study helps for February 8–14: the Beatitudes, “the pure in heart” and Psalm 24, “blessed” sayings in the Dead Sea Scrolls, and “Be ye therefore perfect.”
-- [Come, Follow Me 2027, Week 8: Matthew 6–7](https://eugeneseaich.com/come-follow-me-2027/week-8-matthew-6-7) — Study helps for February 15–21: the Lord’s Prayer, “that which is holy” (Matthew 7:6) in the Didache and the Gospel of Thomas, and the strait gate.
 - [Is Mormonism Christian? What the First Christians Believed](https://eugeneseaich.com/ancient-texts/questions/is-mormonism-christian) — what Latter-day Saints believe about Christ, where they differ from the creeds, and Seaich’s case that the first Christians held the same beliefs.
 - [Did God Have a Wife? Asherah and the Hebrew Goddess](https://eugeneseaich.com/ancient-texts/questions/did-god-have-a-wife) — “Yahweh and his Asherah”: the inscriptions, the Bible’s record, Philo’s two Powers, and Seaich’s link to Heavenly Mother.
 - [Was There a Great Apostasy? What the Early Church Lost](https://eugeneseaich.com/ancient-texts/questions/great-apostasy) — what Seaich argues the early church lost as its structure dissolved and Greek philosophy reshaped doctrine.
@@ -213,8 +138,3 @@ Companion podcast to Understanding Mormonism by Eugene Seaich, published by Seai
 - [Which edition is which](https://eugeneseaich.com/editions): how to tell the 2026 Annotated Editions from earlier printings
 - [Site map (every page)](https://eugeneseaich.com/site-map)
 - Full text for AI systems: [llms-full.txt](https://eugeneseaich.com/llms-full.txt)
-
-## 2026-12-05 update — Free companion podcast added at https://eugeneseaich.com/podcast (7 episodes, RSS feed https://eugeneseaich.com/podcast/feed.xml).
-
-## 2026-11-29 update — Research-questions hub added at https://eugeneseaich.com/ancient-texts/questions. All addresses are extensionless (for example /understanding-mormonism/faq); .html addresses redirect permanently to them.
-

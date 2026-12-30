@@ -480,3 +480,30 @@ dialog.search::backdrop{background:rgba(5,13,36,.7)}
 .nav-more .nav-menu a{white-space:nowrap}
 @media (min-width:1481px) and (max-width:1760px){.nav-more summary{font-size:.68rem;letter-spacing:.08em}.nav{gap:.65rem}.nav .nav-yr{display:none}}
 @media (max-width:1480px){.nav-more .nav-menu{position:static;min-width:0;padding:.4rem 0 .2rem 1rem;border:0;box-shadow:none;background:none;gap:.6rem}}
+
+/* Dec 30 2026: free-chapter buy card, inline signup, Come Follow Me this-week card and quarter filter, reading shelf */
+.buy-card{display:grid;grid-template-columns:170px minmax(0,1fr);gap:1.6rem;align-items:start;background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--gold);padding:1.6rem;margin:2.6rem 0 0}
+.buy-card img{width:100%;height:auto;display:block;box-shadow:0 10px 24px rgba(11,31,74,.3)}
+.buy-card h2{font-size:1.7rem;margin:0 0 .5rem}
+.buy-card p{margin:0 0 .8rem}
+.buy-note{font-size:1.05rem;margin:.9rem 0 0!important}
+.inline-signup{padding:1.6rem;margin:0 0 2rem}
+.inline-signup h2{font-size:1.45rem;margin:0 0 .5rem}
+.inline-signup p{margin:0 0 1rem}
+.form-light label{color:var(--gold-ink)}
+.form-light input{background:#fff;color:var(--ink);border-color:var(--mist)}
+.form-light .note{color:var(--muted)}
+.cfm-hero .form{gap:.55rem;margin-top:1.3rem}
+.cfm-hero .form-lead{margin:0;font-size:1.2rem}
+.form-line{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) auto;gap:.7rem;align-items:end}
+.form-line input{padding:.7rem .8rem}
+.this-week{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--rule);border-left:5px solid var(--gold);padding:1rem 1.2rem;margin-top:1.2rem}
+.this-week p{margin:0}
+.tw-label{font-family:var(--label);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.tw-read{font-size:1.3rem;line-height:1.3;margin-top:.25rem!important}
+.cfm-chips{margin:.4rem 0 1rem}
+.article-table tr.is-now{background:rgba(226,189,92,.2)}
+.article-table tr[hidden]{display:none!important}
+.shelf{border-top:1px solid var(--rule);margin-top:2.6rem;padding-top:.4rem}
+.shelf li{margin-bottom:.5rem}
+@media (max-width:640px){.buy-card{grid-template-columns:1fr;padding:1.2rem}.buy-card picture{max-width:130px}.form-line{grid-template-columns:1fr}.cfm-hero h1{font-size:1.95rem}.cfm-hero{padding-top:1.6rem!important}.this-week .btn,.form-line .btn,.buy-card .btn{width:100%}}
