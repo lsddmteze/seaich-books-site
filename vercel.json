@@ -334,7 +334,7 @@
    "permanent": true
   },
   {
-   "source": "/:path((?!far-off-land|resources|assets/|img/|api/|llms|robots\\.txt|sitemap|The-Far-Off-Land_Free-Sample\\.pdf|site\\.webmanifest|favicon|ee4fb4a3e41eb4bd5d31e5a26cdaed4aa2530a04\\.txt|\\.well-known/).*)",
+   "source": "/:path((?!far-off-land|resources|assets/|img/|api/|llms|robots\\.txt|sitemap|The-Far-Off-Land_Free-Sample\\.pdf|The-Far-Off-Land_Press-Sheet\\.pdf|Before-the-Sixties_Companion\\.pdf|site\\.webmanifest|favicon|ee4fb4a3e41eb4bd5d31e5a26cdaed4aa2530a04\\.txt|\\.well-known/).*)",
    "has": [
     {
      "type": "host",
@@ -353,6 +353,28 @@
     }
    ],
    "destination": "https://thefaroffland.com/The-Far-Off-Land_Free-Sample.pdf",
+   "permanent": true
+  },
+  {
+   "source": "/The-Far-Off-Land_Press-Sheet.pdf",
+   "has": [
+    {
+     "type": "host",
+     "value": "(eugeneseaich\\.com|seaich-books\\.vercel\\.app)"
+    }
+   ],
+   "destination": "https://thefaroffland.com/The-Far-Off-Land_Press-Sheet.pdf",
+   "permanent": true
+  },
+  {
+   "source": "/Before-the-Sixties_Companion.pdf",
+   "has": [
+    {
+     "type": "host",
+     "value": "(eugeneseaich\\.com|seaich-books\\.vercel\\.app)"
+    }
+   ],
+   "destination": "https://thefaroffland.com/Before-the-Sixties_Companion.pdf",
    "permanent": true
   },
   {
