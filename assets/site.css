@@ -507,4 +507,4 @@ dialog.search::backdrop{background:rgba(5,13,36,.7)}
 .shelf{border-top:1px solid var(--rule);margin-top:2.6rem;padding-top:.4rem}
 .shelf li{margin-bottom:.5rem}
 @media (max-width:640px){.buy-card{grid-template-columns:1fr;padding:1.2rem}.buy-card picture{max-width:130px}.form-line{grid-template-columns:1fr}.cfm-hero h1{font-size:1.95rem}.cfm-hero{padding-top:1.6rem!important}.this-week .btn,.form-line .btn,.buy-card .btn{width:100%}}
-.article-table tr[id]{scroll-margin-top:90px}
+.article-table tr[id],.article-body h2[id]{scroll-margin-top:90px}
