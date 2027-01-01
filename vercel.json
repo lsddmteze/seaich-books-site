@@ -224,6 +224,22 @@
    "permanent": false
   },
   {
+   "source": "/review",
+   "has": [
+    {
+     "type": "host",
+     "value": "thefaroffland.com"
+    }
+   ],
+   "destination": "/far-off-land#review",
+   "permanent": false
+  },
+  {
+   "source": "/reviews",
+   "destination": "/review",
+   "permanent": false
+  },
+  {
    "source": "/the-far-off-land",
    "destination": "https://thefaroffland.com/far-off-land",
    "permanent": true
