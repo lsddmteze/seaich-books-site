@@ -131,3 +131,10 @@
 }
 .article-body .answer-box h2{font-size:.8rem;margin:0 0 .5rem}
 .actions .claim-badge{margin-right:.45rem}
+
+/* Jan 1 2027: compact six-volume note, and the offer after a signup */
+.omni-note{display:grid;grid-template-columns:76px 1fr;gap:1.1rem;align-items:center;background:var(--paper);border:1px solid var(--rule);border-left:5px solid var(--gold);padding:1rem 1.2rem;margin:1.5rem 0 2rem}
+.omni-note img{display:block;width:76px;height:auto;box-shadow:0 6px 14px rgba(5,12,22,.25)}
+.omni-note p{margin:0 0 .6rem;font-size:1rem;line-height:1.5}.omni-note p.omni-go{margin:0;display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
+@media (max-width:600px){.article-table:not([data-cfm-table]){display:block;overflow-x:auto}}
+.form-light .form-msg{color:var(--navy)}

@@ -287,6 +287,15 @@
           msg.appendChild(document.createTextNode(" ")); msg.appendChild(a);
         }
       }
+      /* After a signup on the Seaich site, point to the six-volume Kindle edition. */
+      function offerBook() {
+        if (!msg || /(^|\.)thefaroffland\.com$/.test(location.hostname) || /^\/(the-far-off-land|far-off-land|resources)(\/|\.html|$)/.test(location.pathname)) return;
+        var p = document.createElement("span"), b = document.createElement("a");
+        p.className = "form-offer"; p.style.cssText = "display:block;margin-top:.7rem";
+        p.appendChild(document.createTextNode("While you wait for the first email: all six volumes of Ancient Texts and Mormonism are in one Kindle ebook. "));
+        b.href = "https://www.amazon.com/dp/B0HSKPKV6F"; b.target = "_blank"; b.rel = "noopener"; b.textContent = "See it on Amazon";
+        p.appendChild(b); msg.appendChild(p);
+      }
       if (!endpoint) {
         revealSample(isMsg ? "This form is not connected yet. Please try again soon." : (sample ? "Signups open soon. Your free sample is ready now:" : "Signups open soon. Please check back."));
         track("signup_unconfigured", { form: kind });
@@ -298,6 +307,7 @@
           if (!r.ok) throw new Error("HTTP " + r.status);
           f.reset();
           revealSample(isMsg ? "Thank you. Your message was received." : (sample ? (f.getAttribute("data-sample-intro") || "You’re on the list. Here is your free sample:") : "You’re on the list."));
+          if (!isMsg) offerBook();
           track(kind === "course" ? "course_inquiry" : (kind === "contact" ? "contact_submit" : "sign_up"), { method: "email", first_source: ATTR.first_source || "" });
           track("generate_lead", { lead_source: kind, page: location.pathname, first_source: ATTR.first_source || "" });
         })
