@@ -200,6 +200,19 @@
       data.source = location.pathname; data.form = kind;
       var endpoint = (kind === "contact" || kind === "course") ? CFG.contactEndpoint : CFG.newsletterEndpoint;
       var sample = f.getAttribute("data-sample");
+      /* Beside the sample: where to get the whole book. Clicks are tracked by the retailer_click listener above. */
+      function addBuyLinks() {
+        var p = document.createElement("span"); p.className = "after-sample";
+        p.appendChild(document.createTextNode("Ready for the whole book? "));
+        [["Paperback", "B0HR36YBD7"], ["Kindle", "B0HR3819ZN"], ["Hardcover", "B0HSWPVW33"]].forEach(function (b, i) {
+          if (i) p.appendChild(document.createTextNode(" · "));
+          var l = document.createElement("a");
+          l.href = "https://www.amazon.com/dp/" + b[1] + "?tag=seaichlegacy-20"; l.target = "_blank"; l.rel = "noopener sponsored"; l.textContent = b[0];
+          p.appendChild(l);
+        });
+        p.appendChild(document.createTextNode(" on Amazon (paid links)"));
+        msg.appendChild(p);
+      }
       function revealSample(prefix) {
         if (!msg) return;
         msg.innerHTML = "";
@@ -207,6 +220,7 @@
         if (sample) {
           var a = document.createElement("a"); a.href = sample; a.textContent = f.getAttribute("data-sample-label") || "Download the free sample (PDF)";
           msg.appendChild(document.createTextNode(" ")); msg.appendChild(a);
+          if (/Far-Off-Land_Free-Sample/.test(sample)) addBuyLinks();
         }
       }
       if (!endpoint) {
